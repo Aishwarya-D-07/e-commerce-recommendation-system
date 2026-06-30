@@ -1,0 +1,177 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container py-4">
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h1 class="text-white fw-bold mb-1"><i class="fa-solid fa-user-gear text-gradient me-2"></i>Customer Intelligence Profiler</h1>
+            <p class="text-muted">Perform real-time machine learning predictions on customer spending, behavior, segment cohorts, and risk patterns.</p>
+        </div>
+        <div class="d-flex gap-2">
+            <button onclick="clearProfilerForm()" class="btn btn-outline-light"><i class="fa-solid fa-trash me-2"></i>Reset</button>
+            <button id="exportCsvBtn" onclick="exportPredictionsToCSV()" class="btn btn-outline-success" style="display: none;"><i class="fa-solid fa-file-csv me-2"></i>Export CSV</button>
+            <button id="exportPdfBtn" onclick="exportReportToPDF()" class="btn btn-outline-danger" style="display: none;"><i class="fa-solid fa-file-pdf me-2"></i>Export PDF</button>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <!-- Input Form Panel -->
+        <div class="col-lg-5">
+            <div class="card bg-glass border border-secondary border-opacity-10 shadow-lg h-100">
+                <div class="card-body p-4">
+                    <h5 class="text-white fw-bold mb-4 border-bottom border-secondary border-opacity-10 pb-2">
+                        <i class="fa-solid fa-sliders text-indigo me-2"></i>Input Customer Parameters
+                    </h5>
+                    <form id="profilerForm" onsubmit="runPrediction(event)">
+                        <!-- Age -->
+                        <div class="mb-3">
+                            <label for="ageInput" class="form-label text-sm text-muted">Age (Years)</label>
+                            <input type="number" class="form-control border-secondary border-opacity-50" id="ageInput" min="18" max="90" value="35" required>
+                        </div>
+                        
+                        <!-- Gender -->
+                        <div class="mb-3">
+                            <label for="genderInput" class="form-label text-sm text-muted">Gender</label>
+                            <select class="form-select border-secondary border-opacity-50" id="genderInput" required>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                            </select>
+                        </div>
+
+                        <!-- Annual Income -->
+                        <div class="mb-3">
+                            <label for="incomeInput" class="form-label text-sm text-muted">Annual Income ($)</label>
+                            <div class="input-group">
+                                <span class="input-group-text border-secondary border-opacity-50">$</span>
+                                <input type="number" class="form-control border-secondary border-opacity-50" id="incomeInput" min="5000" max="250000" value="55000" required>
+                            </div>
+                        </div>
+
+                        <!-- Product Category -->
+                        <div class="mb-3">
+                            <label for="categoryInput" class="form-label text-sm text-muted">Preferred Product Category</label>
+                            <select class="form-select border-secondary border-opacity-50" id="categoryInput" required>
+                                {% for category in categories %}
+                                <option value="{{ category }}">{{ category }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+
+                        <!-- Total Orders -->
+                        <div class="mb-3">
+                            <label for="ordersInput" class="form-label text-sm text-muted">Total Orders</label>
+                            <input type="number" class="form-control border-secondary border-opacity-50" id="ordersInput" min="1" max="100" value="5" required>
+                        </div>
+
+                        <!-- Average Rating -->
+                        <div class="mb-3">
+                            <label for="ratingInput" class="form-label text-sm text-muted">Average Rating (1.0 to 5.0)</label>
+                            <input type="number" step="0.1" class="form-control border-secondary border-opacity-50" id="ratingInput" min="1.0" max="5.0" value="4.2" required>
+                        </div>
+
+                        <!-- Last Purchase Days -->
+                        <div class="mb-3">
+                            <label for="lastPurchaseInput" class="form-label text-sm text-muted">Days Since Last Purchase</label>
+                            <input type="number" class="form-control border-secondary border-opacity-50" id="lastPurchaseInput" min="1" max="365" value="30" required>
+                        </div>
+
+                        <button type="submit" class="btn btn-indigo w-100 py-2.5 mt-3 fw-bold transition-all">
+                            <i class="fa-solid fa-gears me-2"></i>Evaluate Model Pipeline
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Output Prediction Panel -->
+        <div class="col-lg-7">
+            <!-- Alert Placeholder -->
+            <div id="predictionAlert" class="alert d-none mb-3 border border-secondary border-opacity-10 text-white" role="alert"></div>
+
+            <!-- Welcome Placeholder Card -->
+            <div id="welcomePlaceholderCard" class="card bg-glass border border-secondary border-opacity-10 shadow-lg h-100 d-flex align-items-center justify-content-center text-center p-5">
+                <div>
+                    <i class="fa-solid fa-microchip text-indigo fs-1 mb-3 animate-pulse"></i>
+                    <h3 class="text-white fw-bold">Pipeline Ready</h3>
+                    <p class="text-muted text-sm mx-auto" style="max-width: 400px;">
+                        Configure customer demographics on the left and run the pipeline to compute real-time linear, logistic, random forest, and nearest neighbor recommendation outputs.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Actual Prediction Dashboard (Initially Hidden) -->
+            <div id="predictionResultsDashboard" style="display: none;" class="space-y-4">
+                <!-- Top Supervised Cards -->
+                <div class="row g-3">
+                    <!-- Predicted Spending (LR) -->
+                    <div class="col-md-6">
+                        <div class="card bg-glass border border-secondary border-opacity-10 shadow-sm">
+                            <div class="card-body p-4 text-center">
+                                <span class="text-xs text-muted fw-bold uppercase"><i class="fa-solid fa-dollar-sign text-indigo me-1"></i>Predicted Ticket Spending</span>
+                                <h2 id="predSpendingVal" class="text-white fw-bold mt-2">$0.00</h2>
+                                <span class="text-xs text-muted block mt-1">Linear Regression Model</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Purchase Likelihood (LogReg) -->
+                    <div class="col-md-6">
+                        <div class="card bg-glass border border-secondary border-opacity-10 shadow-sm">
+                            <div class="card-body p-4 text-center">
+                                <span class="text-xs text-muted fw-bold uppercase"><i class="fa-solid fa-calculator text-success me-1"></i>Purchase Likelihood</span>
+                                <h2 id="predPurchaseProbVal" class="text-white fw-bold mt-2">0.0%</h2>
+                                <div class="progress mt-2" style="height: 6px;">
+                                    <div id="predPurchaseProbProgress" class="progress-bar bg-success" role="progressbar" style="width: 0%"></div>
+                                </div>
+                                <span class="text-xs text-muted block mt-1">Logistic Regression Model</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-3">
+                    <!-- Customer Segment (K-Means) -->
+                    <div class="col-md-6">
+                        <div class="card bg-glass border border-secondary border-opacity-10 shadow-sm">
+                            <div class="card-body p-4 text-center">
+                                <span class="text-xs text-muted fw-bold uppercase"><i class="fa-solid fa-users-viewfinder text-warning me-1"></i>Customer Segment Cohort</span>
+                                <div class="mt-2">
+                                    <span id="predSegmentVal" class="badge rounded-pill px-4 py-2 mt-1 fs-5 fw-bold bg-secondary">Unknown</span>
+                                </div>
+                                <span id="predSegmentDesc" class="text-xs text-muted block mt-2">K-Means Clustering Cluster</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Churn Risk (RF) -->
+                    <div class="col-md-6">
+                        <div class="card bg-glass border border-secondary border-opacity-10 shadow-sm">
+                            <div class="card-body p-4 text-center">
+                                <span class="text-xs text-muted fw-bold uppercase"><i class="fa-solid fa-triangle-exclamation text-danger me-1"></i>Churn Risk Probability</span>
+                                <h2 id="predChurnProbVal" class="text-white fw-bold mt-2">0.0%</h2>
+                                <div class="progress mt-2" style="height: 6px;">
+                                    <div id="predChurnProbProgress" class="progress-bar bg-danger" role="progressbar" style="width: 0%"></div>
+                                </div>
+                                <span class="text-xs text-muted block mt-1">Random Forest Predictor</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Recommendations (KNN) -->
+                <div class="card bg-glass border border-secondary border-opacity-10 shadow-sm mt-3">
+                    <div class="card-body p-4">
+                        <h5 class="text-white fw-bold mb-3 border-bottom border-secondary border-opacity-10 pb-2">
+                            <i class="fa-solid fa-wand-magic-sparkles text-gradient me-2"></i>Personalized Top 5 Recommendations
+                        </h5>
+                        <p class="text-muted text-xs mb-3">Calculated via nearest neighbor similarity scoring on category preferences and ordering histories.</p>
+                        
+                        <div id="recommendationsList" class="space-y-2">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

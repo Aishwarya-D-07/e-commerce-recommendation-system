@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container py-5">
+    <!-- Hero Section -->
+    <div class="row align-items-center mb-5 pb-4">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+            <h1 class="display-3 fw-extrabold text-white lh-sm mb-3">
+                Customer Intelligence <br>
+                <span class="text-gradient">AI Platform</span>
+            </h1>
+            <p class="lead text-muted mb-4">
+                Unlock actionable customer insights, predict shopping behaviors, automate cohort segmentation, and deploy personalized recommendation systems with production-grade Machine Learning.
+            </p>
+            <div class="d-flex gap-3">
+                <a href="/dashboard" class="btn btn-indigo btn-lg px-4 py-2 shadow-lg transition-all">
+                    <i class="fa-solid fa-gauge me-2"></i>View Dashboard
+                </a>
+                <a href="/analysis" class="btn btn-outline-light btn-lg px-4 py-2 transition-all">
+                    <i class="fa-solid fa-microchip me-2"></i>Analyze Customer
+                </a>
+            </div>
+        </div>
+        <div class="col-lg-6 text-center">
+            <div class="hero-image-wrapper p-3">
+                <!-- Floating glass panel representing AI -->
+                <div class="glass-panel text-start p-4 border border-secondary border-opacity-25 shadow-2xl relative overflow-hidden">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div class="badge bg-indigo-subtle text-indigo px-3 py-2 rounded-pill text-xs font-semibold">Active AI Models</div>
+                        <div class="text-xs text-muted">Core Status: Online</div>
+                    </div>
+                    <h5 class="text-white fw-bold mb-2">Multi-Agent Intelligence</h5>
+                    <div class="space-y-3">
+                        <div class="d-flex align-items-center text-sm py-1 border-bottom border-secondary border-opacity-10">
+                            <span class="dot-indicator bg-success me-2"></span>
+                            <span class="text-muted flex-grow-1">Linear Regression: Spending Prediction</span>
+                            <span class="text-white fw-semibold">R² = 48.0%</span>
+                        </div>
+                        <div class="d-flex align-items-center text-sm py-1 border-bottom border-secondary border-opacity-10">
+                            <span class="dot-indicator bg-success me-2"></span>
+                            <span class="text-muted flex-grow-1">Logistic Regression: Purchase Propensity</span>
+                            <span class="text-white fw-semibold">Acc = 75.0%</span>
+                        </div>
+                        <div class="d-flex align-items-center text-sm py-1 border-bottom border-secondary border-opacity-10">
+                            <span class="dot-indicator bg-success me-2"></span>
+                            <span class="text-muted flex-grow-1">Random Forest: Predictive Churn Guard</span>
+                            <span class="text-white fw-semibold">Acc = 100.0%</span>
+                        </div>
+                        <div class="d-flex align-items-center text-sm py-1">
+                            <span class="dot-indicator bg-success me-2"></span>
+                            <span class="text-muted flex-grow-1">K-Means Clustered Segments</span>
+                            <span class="text-white fw-semibold">K = 4 Cohorts</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Grid -->
+    <div class="row g-4 mt-2">
+        <div class="col-md-4">
+            <div class="card card-hover bg-glass h-100 border border-secondary border-opacity-10 shadow-lg">
+                <div class="card-body p-4">
+                    <div class="feature-icon bg-indigo-subtle text-indigo mb-3">
+                        <i class="fa-solid fa-chart-pie fs-4"></i>
+                    </div>
+                    <h4 class="card-title text-white fw-bold">E-Commerce KPI Dashboard</h4>
+                    <p class="card-text text-muted text-sm">
+                        Monitor revenue metrics, order volumes, average customer spending, active client ratios, and customer category splits interactively.
+                    </p>
+                    <a href="/dashboard" class="stretched-link text-indigo text-decoration-none fw-semibold">Explore Metrics <i class="fa-solid fa-arrow-right text-xs ms-1"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card card-hover bg-glass h-100 border border-secondary border-opacity-10 shadow-lg">
+                <div class="card-body p-4">
+                    <div class="feature-icon bg-success-subtle text-success mb-3">
+                        <i class="fa-solid fa-user-check fs-4"></i>
+                    </div>
+                    <h4 class="card-title text-white fw-bold">Customer Profiler & AI</h4>
+                    <p class="card-text text-muted text-sm">
+                        Enter specific demographic and engagement details to predict spending amounts, purchase likelihood, churn risks, and cluster assignments.
+                    </p>
+                    <a href="/analysis" class="stretched-link text-success text-decoration-none fw-semibold">Predict Profiles <i class="fa-solid fa-arrow-right text-xs ms-1"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card card-hover bg-glass h-100 border border-secondary border-opacity-10 shadow-lg">
+                <div class="card-body p-4">
+                    <div class="feature-icon bg-warning-subtle text-warning mb-3">
+                        <i class="fa-solid fa-wand-magic-sparkles fs-4"></i>
+                    </div>
+                    <h4 class="card-title text-white fw-bold">KNN Recommendation</h4>
+                    <p class="card-text text-muted text-sm">
+                        Leverage K-Nearest Neighbors to identify similar buyer personas, discover target items based on their shopping logs, and view similarity scores.
+                    </p>
+                    <a href="/recommendation" class="stretched-link text-warning text-decoration-none fw-semibold">Generate Recommendations <i class="fa-solid fa-arrow-right text-xs ms-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,1001 @@
+Customer_ID,Customer_Name,Age,Gender,Annual_Income,Product_Category,Purchase_Amount,Purchased,Total_Orders,Average_Rating,Last_Purchase_Days,Spending_Score,Product_Name,Purchase_Date
+CUST0001,Kenneth Davis,43,Male,75426,Clothing,120.16,1,3,4.3,115,26,Jeans,2026-03-06
+CUST0002,Michael Baker,32,Male,57272,Electronics,212.92,1,6,3.0,121,41,Smartphone,2026-02-28
+CUST0003,Joseph Allen,38,Male,73696,Sports & Outdoors,142.23,1,5,4.3,96,36,Running Shoes,2026-03-25
+CUST0004,Emily Moore,25,Male,48073,Clothing,138.13,1,5,3.4,283,19,Dress,2025-09-19
+CUST0005,Sarah Martinez,40,Male,86226,Home & Kitchen,192.49,1,6,3.9,142,32,Coffee Maker,2026-02-07
+CUST0006,Michael Thompson,29,Female,50220,Electronics,340.5,1,7,4.7,21,63,Tablet,2026-06-08
+CUST0007,Linda Harris,52,Male,75502,Sports & Outdoors,226.98,1,12,4.1,44,66,Water Bottle,2026-05-16
+CUST0008,Amanda Jones,37,Male,70909,Home & Kitchen,247.68,0,7,3.9,24,49,Coffee Maker,2026-06-05
+CUST0009,Michael Harris,44,Female,84858,Home & Kitchen,410.09,1,7,4.2,40,63,Air Fryer,2026-05-20
+CUST0010,Susan Nelson,21,Female,38190,Electronics,73.68,0,3,4.0,365,8,Bluetooth Speaker,2025-06-29
+CUST0011,Paul Campbell,18,Male,109938,Beauty,363.84,0,4,5.0,117,71,Lipstick Set,2026-03-04
+CUST0012,Kenneth Hall,31,Male,69578,Electronics,370.75,0,13,3.4,66,69,Wireless Headphones,2026-04-24
+CUST0013,Christopher Sanchez,54,Female,134347,Sports & Outdoors,324.91,1,15,3.8,25,85,Camping Tent,2026-06-04
+CUST0014,Michelle Young,45,Female,61656,Beauty,74.44,1,3,5.0,284,10,Perfume,2025-09-18
+CUST0015,Jessica Mitchell,33,Female,70841,Beauty,163.65,1,5,4.9,39,24,Hair Dryer,2026-05-21
+CUST0016,Joseph Rodriguez,53,Female,152797,Electronics,560.23,1,8,4.8,57,95,Smartphone,2026-05-03
+CUST0017,David Baker,41,Female,50202,Beauty,278.92,1,10,4.4,36,40,Face Serum,2026-05-24
+CUST0018,Sandra King,27,Female,41262,Electronics,195.47,0,8,4.0,89,34,Tablet,2026-04-01
+CUST0019,Carol Wright,36,Female,78105,Home & Kitchen,152.62,1,7,3.2,83,33,Coffee Maker,2026-04-07
+CUST0020,David Robinson,50,Male,75770,Home & Kitchen,216.37,0,11,4.7,205,27,Dinnerware Set,2025-12-06
+CUST0021,Steven Miller,24,Female,26488,Sports & Outdoors,44.8,1,3,4.1,3,7,Backpack,2026-06-26
+CUST0022,Lisa Carter,27,Male,70889,Sports & Outdoors,323.46,1,10,3.3,34,61,Yoga Mat,2026-05-26
+CUST0023,Ashley Johnson,28,Male,79919,Home & Kitchen,101.27,1,6,3.7,104,10,Air Fryer,2026-03-17
+CUST0024,Andrew Garcia,19,Male,34236,Electronics,81.59,0,3,5.0,59,15,Bluetooth Speaker,2026-05-01
+CUST0025,William Nelson,57,Female,46547,Clothing,126.36,1,5,3.8,98,24,Jacket,2026-03-23
+CUST0026,Joshua Ramirez,38,Male,64220,Clothing,94.47,1,8,4.9,9,33,Dress,2026-06-20
+CUST0027,Kevin Adams,32,Female,62759,Sports & Outdoors,242.15,1,12,3.9,117,64,Running Shoes,2026-03-04
+CUST0028,Joseph Jones,47,Female,109742,Sports & Outdoors,441.79,1,10,4.5,18,75,Dumbbells Set,2026-06-11
+CUST0029,James Jones,56,Male,42636,Electronics,263.94,1,7,4.7,170,63,Smartwatch,2026-01-10
+CUST0030,Jessica Moore,39,Female,38955,Clothing,225.64,0,13,3.4,70,75,Dress,2026-04-20
+CUST0031,Andrew Torres,29,Female,36485,Beauty,275.88,1,7,4.6,64,75,Face Serum,2026-04-26
+CUST0032,Michael Nelson,28,Female,22523,Beauty,279.25,1,11,4.2,60,84,Face Serum,2026-04-30
+CUST0033,Patricia Baker,30,Male,95845,Home & Kitchen,205.05,1,19,5.0,18,92,Coffee Maker,2026-06-11
+CUST0034,Richard Wright,37,Female,93941,Clothing,377.63,1,14,3.6,153,73,Jacket,2026-01-27
+CUST0035,Robert Lewis,20,Male,150801,Sports & Outdoors,424.06,0,12,4.7,52,76,Yoga Mat,2026-05-08
+CUST0036,Timothy Thomas,63,Male,73372,Beauty,471.0,0,8,3.6,33,66,Perfume,2026-05-27
+CUST0037,Patricia Hernandez,50,Female,95441,Beauty,228.79,1,18,4.3,3,98,Lipstick Set,2026-06-26
+CUST0038,Sandra Jackson,22,Female,87309,Sports & Outdoors,407.63,1,11,3.8,192,65,Camping Tent,2025-12-19
+CUST0039,Elizabeth Gonzalez,41,Female,34060,Electronics,285.1,1,12,4.1,133,74,Bluetooth Speaker,2026-02-16
+CUST0040,Patricia Mitchell,32,Female,121538,Sports & Outdoors,388.38,1,8,4.4,45,73,Running Shoes,2026-05-15
+CUST0041,Dorothy Hernandez,28,Male,50442,Electronics,191.43,1,7,4.2,133,25,Wireless Headphones,2026-02-16
+CUST0042,Robert Baker,55,Male,58518,Sports & Outdoors,110.63,1,11,5.0,24,39,Dumbbells Set,2026-06-05
+CUST0043,John Flores,42,Male,69704,Sports & Outdoors,155.47,1,3,4.5,11,46,Backpack,2026-06-18
+CUST0044,Thomas Wilson,24,Female,30370,Beauty,528.11,1,9,3.9,1,91,Perfume,2026-06-28
+CUST0045,Karen Robinson,31,Female,47606,Electronics,52.99,1,3,4.0,176,10,Smartphone,2026-01-04
+CUST0046,Andrew Miller,29,Male,84943,Sports & Outdoors,310.47,1,7,4.0,24,67,Water Bottle,2026-06-05
+CUST0047,Daniel Jones,66,Male,31067,Clothing,360.3,1,17,3.5,33,76,Sneakers,2026-05-27
+CUST0048,Amanda Martin,36,Male,71304,Sports & Outdoors,179.86,0,3,3.2,9,43,Water Bottle,2026-06-20
+CUST0049,Michael Rodriguez,40,Female,137537,Electronics,359.13,1,14,4.1,38,92,Tablet,2026-05-22
+CUST0050,Sarah Jackson,25,Male,47644,Clothing,125.65,0,5,3.3,17,13,Dress,2026-06-12
+CUST0051,Thomas Allen,30,Female,25597,Electronics,270.34,1,6,3.6,177,69,Smartphone,2026-01-03
+CUST0052,Sarah Williams,40,Male,27737,Clothing,288.95,0,11,4.2,18,65,Dress,2026-06-11
+CUST0053,David Mitchell,30,Female,62947,Beauty,139.05,1,7,4.1,29,49,Hair Dryer,2026-05-31
+CUST0054,Robert Hall,30,Male,77260,Home & Kitchen,238.18,1,11,5.0,108,61,Dinnerware Set,2026-03-13
+CUST0055,Margaret Rodriguez,42,Male,26048,Electronics,278.55,1,12,3.8,24,65,Smartwatch,2026-06-05
+CUST0056,Jessica Nelson,34,Male,44497,Sports & Outdoors,255.08,0,9,2.8,31,75,Running Shoes,2026-05-29
+CUST0057,Melissa Martinez,41,Male,71213,Clothing,155.59,1,4,4.2,15,16,Sneakers,2026-06-14
+CUST0058,Melissa Perez,44,Female,97709,Clothing,178.99,1,3,4.2,3,21,Jacket,2026-06-26
+CUST0059,Brian Miller,56,Female,75030,Beauty,231.13,1,5,3.8,23,31,Perfume,2026-06-06
+CUST0060,Sandra Thompson,49,Female,90603,Clothing,192.65,1,5,5.0,59,24,Jeans,2026-05-01
+CUST0061,Richard Sanchez,40,Female,38343,Electronics,358.99,1,13,4.5,152,60,Smartwatch,2026-01-28
+CUST0062,Steven Sanchez,38,Female,86412,Electronics,139.39,1,2,4.0,39,22,Smartwatch,2026-05-21
+CUST0063,Thomas Williams,48,Male,86794,Home & Kitchen,331.09,0,6,3.6,179,47,Desk Lamp,2026-01-01
+CUST0064,Margaret Hill,50,Male,38967,Sports & Outdoors,185.66,1,9,4.4,136,60,Dumbbells Set,2026-02-13
+CUST0065,Amanda Ramirez,31,Male,51461,Sports & Outdoors,188.98,1,10,4.2,21,51,Camping Tent,2026-06-08
+CUST0066,Melissa Mitchell,24,Male,20761,Electronics,306.33,1,7,4.9,1,65,Tablet,2026-06-28
+CUST0067,Donna Lee,39,Male,69544,Home & Kitchen,72.6,1,1,4.5,140,10,Dinnerware Set,2026-02-09
+CUST0068,Anthony Lee,40,Female,65887,Sports & Outdoors,224.71,1,4,3.5,12,58,Dumbbells Set,2026-06-17
+CUST0069,Kevin Harris,18,Male,85706,Home & Kitchen,211.17,1,12,3.6,128,63,Vacuum Cleaner,2026-02-21
+CUST0070,James Martin,33,Female,20674,Sports & Outdoors,403.44,1,8,4.5,91,69,Backpack,2026-03-30
+CUST0071,Sandra Lewis,38,Female,56867,Sports & Outdoors,221.19,0,5,3.5,11,44,Running Shoes,2026-06-18
+CUST0072,Melissa Hernandez,57,Male,39951,Sports & Outdoors,260.24,1,9,4.6,2,66,Water Bottle,2026-06-27
+CUST0073,Timothy Thomas,44,Female,22483,Clothing,259.2,1,10,3.3,49,81,Jeans,2026-05-11
+CUST0074,Jessica Walker,44,Male,69042,Sports & Outdoors,278.52,1,4,4.2,42,58,Dumbbells Set,2026-05-18
+CUST0075,Matthew Young,18,Female,43127,Electronics,275.48,1,12,3.9,171,63,Smartphone,2026-01-09
+CUST0076,Joseph Lopez,22,Female,127933,Clothing,554.44,1,16,4.5,47,95,T-Shirt,2026-05-13
+CUST0077,Sandra Nelson,37,Female,43585,Beauty,98.88,0,1,4.2,130,11,Hair Dryer,2026-02-19
+CUST0078,Steven Ramirez,43,Female,74300,Beauty,191.39,1,6,4.5,11,34,Face Serum,2026-06-18
+CUST0079,Jessica Green,40,Female,65818,Sports & Outdoors,110.6,0,6,4.2,27,15,Running Shoes,2026-06-02
+CUST0080,Sarah Lewis,46,Male,79705,Clothing,154.72,1,9,4.9,40,28,Jacket,2026-05-20
+CUST0081,Paul Garcia,25,Male,106352,Beauty,183.31,1,13,3.4,146,71,Eye Palette,2026-02-03
+CUST0082,Susan Jones,49,Female,87789,Sports & Outdoors,191.55,1,9,4.3,104,51,Running Shoes,2026-03-17
+CUST0083,Susan Clark,32,Female,58478,Sports & Outdoors,240.51,1,6,3.8,74,34,Camping Tent,2026-04-16
+CUST0084,Timothy Torres,30,Female,85549,Home & Kitchen,346.67,1,12,4.3,4,68,Blender,2026-06-25
+CUST0085,Anthony Wright,18,Male,60390,Home & Kitchen,213.55,1,11,4.1,126,60,Vacuum Cleaner,2026-02-23
+CUST0086,Matthew Perez,45,Female,96630,Beauty,222.08,0,8,4.5,157,30,Perfume,2026-01-23
+CUST0087,Paul Johnson,33,Female,79740,Electronics,242.72,1,3,4.3,317,40,Smartphone,2025-08-16
+CUST0088,William Robinson,21,Male,134380,Beauty,398.65,1,16,4.2,115,85,Lipstick Set,2026-03-06
+CUST0089,Christopher Perez,52,Female,47960,Beauty,280.24,1,7,4.3,116,63,Lipstick Set,2026-03-05
+CUST0090,Donald Johnson,31,Male,65158,Home & Kitchen,154.43,0,7,2.9,147,27,Air Fryer,2026-02-02
+CUST0091,Deborah Adams,25,Male,61125,Clothing,109.64,0,2,4.9,63,7,Jeans,2026-04-27
+CUST0092,Donna Martinez,36,Male,134696,Electronics,512.07,0,9,4.0,1,81,Bluetooth Speaker,2026-06-28
+CUST0093,Sandra Hall,22,Female,67656,Clothing,194.48,1,8,4.1,228,30,Sweater,2025-11-13
+CUST0094,Melissa Rivera,52,Male,80371,Clothing,122.04,1,2,5.0,88,19,Jacket,2026-04-02
+CUST0095,Mary Martin,48,Female,29310,Clothing,258.81,1,12,2.6,53,75,T-Shirt,2026-05-07
+CUST0096,Kenneth Thomas,42,Male,51584,Home & Kitchen,214.94,1,6,3.9,27,51,Desk Lamp,2026-06-02
+CUST0097,Linda Torres,27,Male,30518,Beauty,233.1,1,8,3.7,1,61,Eye Palette,2026-06-28
+CUST0098,Steven Adams,59,Female,150967,Beauty,398.46,1,17,4.8,67,90,Face Serum,2026-04-23
+CUST0099,Lisa Green,53,Female,74963,Beauty,151.81,0,2,5.0,28,18,Perfume,2026-06-01
+CUST0100,Michelle Moore,25,Female,81587,Sports & Outdoors,495.54,1,8,4.0,18,58,Water Bottle,2026-06-11
+CUST0101,Jessica Garcia,51,Female,72338,Clothing,143.61,1,3,5.0,189,26,Sneakers,2025-12-22
+CUST0102,Kevin Harris,19,Female,140768,Home & Kitchen,257.28,1,13,3.8,8,84,Air Fryer,2026-06-21
+CUST0103,Daniel Taylor,55,Female,41993,Sports & Outdoors,298.85,0,6,4.3,199,64,Camping Tent,2025-12-12
+CUST0104,Kimberly Smith,41,Male,124459,Beauty,378.52,1,12,4.7,38,77,Face Serum,2026-05-22
+CUST0105,Jessica Hall,33,Female,88776,Beauty,164.2,0,6,4.8,55,44,Face Serum,2026-05-05
+CUST0106,Jennifer Jackson,49,Male,67235,Clothing,299.43,1,4,4.6,49,43,Jacket,2026-05-11
+CUST0107,Lisa Walker,42,Female,73414,Sports & Outdoors,281.43,1,8,4.0,41,65,Water Bottle,2026-05-19
+CUST0108,Sandra Moore,36,Female,48016,Electronics,252.87,1,20,4.1,148,71,Tablet,2026-02-01
+CUST0109,Linda Mitchell,48,Male,121831,Beauty,632.93,1,8,4.0,13,84,Lipstick Set,2026-06-16
+CUST0110,Timothy King,26,Female,61664,Clothing,125.9,1,10,5.0,253,25,Jacket,2025-10-19
+CUST0111,Barbara Martin,51,Male,91805,Clothing,94.81,1,4,5.0,365,11,Jacket,2025-06-29
+CUST0112,Patricia Scott,50,Female,81295,Clothing,308.43,0,10,4.3,25,54,Dress,2026-06-04
+CUST0113,Ashley Miller,22,Male,77818,Beauty,150.4,1,7,3.9,143,48,Face Serum,2026-02-06
+CUST0114,Barbara Brown,18,Female,74364,Beauty,65.3,0,4,3.2,192,5,Moisturizer,2025-12-19
+CUST0115,Betty Young,34,Male,87081,Electronics,206.35,1,4,4.4,134,37,Wireless Headphones,2026-02-15
+CUST0116,Andrew Martin,18,Male,45952,Electronics,95.17,0,3,4.7,19,23,Bluetooth Speaker,2026-06-10
+CUST0117,Joshua Hill,60,Male,68334,Beauty,57.97,0,4,4.4,112,8,Face Serum,2026-03-09
+CUST0118,Karen Nguyen,39,Female,44575,Sports & Outdoors,296.47,1,14,3.7,54,90,Yoga Mat,2026-05-06
+CUST0119,Melissa Miller,34,Male,59474,Home & Kitchen,331.97,1,10,3.8,1,62,Desk Lamp,2026-06-28
+CUST0120,Jessica Lopez,52,Male,128268,Beauty,538.13,1,7,3.1,22,76,Face Serum,2026-06-07
+CUST0121,Donald Jackson,58,Male,40773,Home & Kitchen,422.37,1,11,5.0,2,94,Desk Lamp,2026-06-27
+CUST0122,Robert Baker,24,Male,38330,Sports & Outdoors,91.6,0,2,3.6,81,15,Camping Tent,2026-04-09
+CUST0123,Richard Ramirez,41,Male,71318,Clothing,303.62,0,10,3.4,56,46,Jacket,2026-05-04
+CUST0124,Robert Brown,36,Male,53441,Sports & Outdoors,196.54,0,8,3.4,68,27,Camping Tent,2026-04-22
+CUST0125,Charles Lewis,29,Male,80210,Home & Kitchen,244.0,1,4,4.4,7,39,Desk Lamp,2026-06-22
+CUST0126,Sarah Allen,39,Female,62220,Sports & Outdoors,354.29,0,14,3.4,6,48,Yoga Mat,2026-06-23
+CUST0127,Melissa Lee,23,Female,138646,Clothing,423.94,1,16,4.2,79,80,Dress,2026-04-11
+CUST0128,Andrew Nguyen,37,Male,80766,Home & Kitchen,135.04,1,4,4.4,2,23,Dinnerware Set,2026-06-27
+CUST0129,Timothy Lopez,44,Female,67299,Beauty,62.48,1,6,4.3,113,45,Lipstick Set,2026-03-08
+CUST0130,Emily Ramirez,29,Female,55560,Beauty,181.05,1,4,3.9,9,34,Lipstick Set,2026-06-20
+CUST0131,Christopher Nelson,33,Male,65056,Home & Kitchen,83.25,0,5,4.6,21,20,Vacuum Cleaner,2026-06-08
+CUST0132,Charles Nelson,23,Female,20470,Sports & Outdoors,148.76,1,2,4.6,1,29,Yoga Mat,2026-06-28
+CUST0133,Christopher Taylor,48,Female,99597,Beauty,298.41,1,13,4.1,65,85,Hair Dryer,2026-04-25
+CUST0134,James Nelson,37,Female,56001,Clothing,207.62,1,12,5.0,171,46,Sweater,2026-01-09
+CUST0135,Timothy Young,63,Female,52914,Clothing,146.38,1,3,4.6,128,24,Jacket,2026-02-21
+CUST0136,Charles Lewis,62,Female,92917,Sports & Outdoors,313.42,1,5,4.2,150,72,Dumbbells Set,2026-01-30
+CUST0137,Karen Scott,28,Male,61861,Electronics,264.86,0,6,4.8,6,47,Wireless Headphones,2026-06-23
+CUST0138,Linda Robinson,45,Male,65277,Clothing,227.2,0,10,3.5,130,42,Sneakers,2026-02-19
+CUST0139,Charles Allen,27,Female,63530,Beauty,253.71,1,10,3.3,50,67,Face Serum,2026-05-10
+CUST0140,Kimberly Martinez,35,Female,152084,Sports & Outdoors,559.06,1,19,3.8,45,88,Backpack,2026-05-15
+CUST0141,William Jones,52,Female,70899,Beauty,188.73,0,4,4.8,16,26,Lipstick Set,2026-06-13
+CUST0142,Steven Moore,42,Male,44533,Home & Kitchen,365.41,1,13,4.1,47,67,Dinnerware Set,2026-05-13
+CUST0143,Kevin Young,18,Male,72600,Beauty,302.03,1,7,4.6,31,59,Lipstick Set,2026-05-29
+CUST0144,Timothy Wright,31,Female,72203,Home & Kitchen,197.83,0,5,4.4,82,60,Air Fryer,2026-04-08
+CUST0145,Jessica Torres,20,Female,24466,Beauty,214.42,1,12,2.8,26,70,Moisturizer,2026-06-03
+CUST0146,Donald Rivera,19,Female,43825,Clothing,227.86,0,11,5.0,3,63,Sneakers,2026-06-26
+CUST0147,William Allen,51,Female,64261,Beauty,158.69,1,4,5.0,23,26,Moisturizer,2026-06-06
+CUST0148,Sandra Smith,56,Male,89933,Clothing,241.36,1,12,5.0,6,67,T-Shirt,2026-06-23
+CUST0149,Thomas Perez,51,Female,65353,Home & Kitchen,177.06,0,3,4.3,115,55,Desk Lamp,2026-03-06
+CUST0150,Matthew Lee,39,Female,44973,Electronics,113.84,1,5,4.0,8,13,Bluetooth Speaker,2026-06-21
+CUST0151,Kenneth Baker,37,Female,95083,Electronics,193.66,0,2,4.6,141,18,Laptop,2026-02-08
+CUST0152,Timothy Green,42,Male,52758,Home & Kitchen,135.12,1,7,3.6,56,36,Coffee Maker,2026-05-04
+CUST0153,Patricia Jackson,18,Female,30420,Clothing,354.76,1,20,4.4,15,91,Jeans,2026-06-14
+CUST0154,Andrew Baker,48,Male,158690,Electronics,309.32,1,12,4.4,153,77,Bluetooth Speaker,2026-01-27
+CUST0155,Donna Baker,18,Male,54563,Sports & Outdoors,158.83,1,7,3.6,62,40,Dumbbells Set,2026-04-28
+CUST0156,Kenneth Taylor,37,Female,34540,Electronics,232.67,1,9,5.0,43,65,Laptop,2026-05-17
+CUST0157,Carol Wright,38,Male,146448,Home & Kitchen,366.38,1,8,3.6,52,83,Dinnerware Set,2026-05-08
+CUST0158,Margaret Hall,20,Female,85113,Home & Kitchen,284.44,0,13,4.4,3,65,Air Fryer,2026-06-26
+CUST0159,Donald Miller,48,Male,36161,Home & Kitchen,328.49,1,15,3.6,64,77,Dinnerware Set,2026-04-26
+CUST0160,Brian Jackson,18,Male,43009,Beauty,207.05,1,8,4.7,217,28,Lipstick Set,2025-11-24
+CUST0161,Carol Roberts,33,Male,56445,Beauty,98.26,0,3,4.6,235,10,Lipstick Set,2025-11-06
+CUST0162,Joseph Hill,38,Female,49013,Clothing,226.21,1,16,4.4,8,74,Sweater,2026-06-21
+CUST0163,Timothy Campbell,38,Male,71095,Electronics,224.5,1,15,4.5,16,60,Smartwatch,2026-06-13
+CUST0164,John Nguyen,33,Female,48663,Electronics,132.98,1,6,4.9,115,18,Smartwatch,2026-03-06
+CUST0165,Anthony Lopez,52,Male,94874,Sports & Outdoors,321.45,1,15,4.4,46,75,Water Bottle,2026-05-14
+CUST0166,Sarah Hernandez,39,Female,100583,Beauty,188.05,0,9,3.3,62,14,Lipstick Set,2026-04-28
+CUST0167,Nancy Davis,51,Female,72194,Clothing,154.91,0,2,4.1,133,21,Jeans,2026-02-16
+CUST0168,George Baker,35,Female,71825,Sports & Outdoors,199.51,1,5,3.9,159,30,Water Bottle,2026-01-21
+CUST0169,Betty Smith,45,Female,54503,Beauty,201.58,1,5,4.2,21,59,Lipstick Set,2026-06-08
+CUST0170,Carol Taylor,49,Female,101659,Home & Kitchen,248.74,0,5,3.7,158,31,Coffee Maker,2026-01-22
+CUST0171,Donald Johnson,26,Female,55575,Clothing,85.38,1,5,4.5,64,7,Dress,2026-04-26
+CUST0172,Sandra Hall,44,Female,85700,Electronics,365.78,1,11,4.9,70,50,Wireless Headphones,2026-04-20
+CUST0173,John Martin,36,Female,115329,Clothing,383.49,1,9,2.9,12,83,Sweater,2026-06-17
+CUST0174,Sandra White,38,Female,50220,Clothing,159.37,0,7,3.6,10,35,Sneakers,2026-06-19
+CUST0175,Ashley Flores,39,Female,39066,Home & Kitchen,217.7,0,5,4.1,211,31,Coffee Maker,2025-11-30
+CUST0176,Susan Lewis,47,Female,100969,Home & Kitchen,131.86,0,1,4.2,98,14,Coffee Maker,2026-03-23
+CUST0177,Lisa Wright,29,Female,116868,Home & Kitchen,316.92,0,11,3.9,2,83,Air Fryer,2026-06-27
+CUST0178,Sandra Garcia,35,Male,87669,Sports & Outdoors,211.43,1,9,4.9,47,58,Yoga Mat,2026-05-13
+CUST0179,Nancy Thomas,18,Male,30316,Clothing,83.53,0,4,4.2,188,19,T-Shirt,2025-12-23
+CUST0180,Kimberly Wilson,30,Male,84629,Clothing,131.51,0,9,3.4,87,25,Jacket,2026-04-03
+CUST0181,Joshua Smith,50,Female,91900,Clothing,138.54,0,3,3.4,2,16,Jeans,2026-06-27
+CUST0182,Barbara Davis,53,Male,113842,Home & Kitchen,211.87,1,13,3.6,21,72,Air Fryer,2026-06-08
+CUST0183,Mary Lopez,60,Female,99838,Beauty,394.38,1,22,3.8,1,84,Hair Dryer,2026-06-28
+CUST0184,Robert Walker,36,Female,61449,Sports & Outdoors,51.03,1,3,3.9,243,9,Backpack,2025-10-29
+CUST0185,Steven Anderson,52,Male,78544,Sports & Outdoors,121.51,1,8,3.2,25,34,Water Bottle,2026-06-04
+CUST0186,Mary Brown,22,Female,33024,Beauty,75.03,1,9,4.5,84,33,Eye Palette,2026-04-06
+CUST0187,Amanda Lewis,32,Male,41862,Home & Kitchen,104.42,1,6,3.2,178,6,Dinnerware Set,2026-01-02
+CUST0188,William Moore,41,Female,28273,Sports & Outdoors,375.64,1,13,4.1,26,90,Backpack,2026-06-03
+CUST0189,Steven Hill,20,Female,104225,Electronics,451.85,1,13,2.6,56,92,Tablet,2026-05-04
+CUST0190,Deborah Scott,37,Male,83100,Clothing,337.8,1,10,4.2,153,61,Sneakers,2026-01-27
+CUST0191,Sandra Sanchez,37,Female,62672,Home & Kitchen,185.91,1,4,4.8,22,25,Vacuum Cleaner,2026-06-07
+CUST0192,Thomas White,31,Male,50572,Beauty,294.12,1,9,4.5,31,60,Moisturizer,2026-05-29
+CUST0193,Jennifer Garcia,29,Female,114417,Home & Kitchen,194.8,1,5,4.2,74,73,Air Fryer,2026-04-16
+CUST0194,Emily Scott,35,Female,52916,Beauty,168.42,0,12,3.6,9,49,Lipstick Set,2026-06-20
+CUST0195,Timothy Ramirez,38,Male,85055,Sports & Outdoors,214.7,1,2,4.8,127,18,Water Bottle,2026-02-22
+CUST0196,Andrew Allen,43,Male,128675,Beauty,467.98,1,10,3.8,11,85,Perfume,2026-06-18
+CUST0197,Daniel Scott,42,Female,93803,Home & Kitchen,347.76,1,11,4.1,1,91,Dinnerware Set,2026-06-28
+CUST0198,Margaret Scott,47,Male,62650,Home & Kitchen,129.82,1,10,3.6,40,38,Coffee Maker,2026-05-20
+CUST0199,Brian Carter,55,Female,83893,Home & Kitchen,114.63,1,6,3.6,175,5,Coffee Maker,2026-01-05
+CUST0200,Elizabeth Torres,32,Female,115203,Electronics,132.71,1,14,4.1,10,97,Smartphone,2026-06-19
+CUST0201,Susan Harris,31,Female,80702,Clothing,272.8,1,8,4.3,74,49,Jacket,2026-04-16
+CUST0202,Christopher Roberts,27,Male,70381,Clothing,214.13,0,4,3.6,11,24,Jeans,2026-06-18
+CUST0203,Patricia Baker,18,Male,45064,Beauty,157.8,1,6,3.4,1,60,Face Serum,2026-06-28
+CUST0204,Anthony Moore,44,Male,78374,Electronics,104.57,1,5,4.8,147,20,Smartwatch,2026-02-02
+CUST0205,Charles Baker,35,Female,60623,Home & Kitchen,228.03,1,3,3.7,30,35,Coffee Maker,2026-05-30
+CUST0206,Joshua Brown,39,Male,45411,Clothing,266.48,1,8,4.2,38,60,Jeans,2026-05-22
+CUST0207,Charles Lee,38,Male,157393,Beauty,280.42,1,8,3.7,46,72,Perfume,2026-05-14
+CUST0208,Paul Rivera,42,Male,55878,Home & Kitchen,186.68,1,9,5.0,1,63,Coffee Maker,2026-06-28
+CUST0209,Melissa Williams,27,Female,99399,Electronics,262.5,1,14,4.2,1,97,Smartwatch,2026-06-28
+CUST0210,Andrew Sanchez,48,Female,33789,Beauty,266.56,0,8,4.1,9,79,Moisturizer,2026-06-20
+CUST0211,David Flores,32,Female,69828,Home & Kitchen,187.55,1,6,4.3,136,33,Coffee Maker,2026-02-13
+CUST0212,Michael Thomas,38,Female,89092,Sports & Outdoors,296.17,1,8,3.4,1,61,Yoga Mat,2026-06-28
+CUST0213,Karen Mitchell,45,Female,26860,Clothing,259.27,1,16,3.4,3,82,T-Shirt,2026-06-26
+CUST0214,Linda King,32,Male,60008,Home & Kitchen,101.33,0,4,4.3,144,19,Blender,2026-02-05
+CUST0215,Michelle Martinez,21,Male,142798,Home & Kitchen,490.83,1,12,4.5,6,96,Air Fryer,2026-06-23
+CUST0216,Elizabeth Carter,18,Male,135964,Beauty,403.4,1,8,3.5,1,76,Face Serum,2026-06-28
+CUST0217,Timothy Nguyen,40,Female,61299,Sports & Outdoors,184.05,1,11,5.0,73,68,Camping Tent,2026-04-17
+CUST0218,Donna Lee,27,Female,152586,Electronics,468.82,1,17,4.7,15,97,Laptop,2026-06-14
+CUST0219,Karen Moore,42,Male,25584,Electronics,248.99,1,5,4.4,138,71,Smartwatch,2026-02-11
+CUST0220,John Brown,18,Female,42984,Electronics,127.2,0,7,4.7,3,29,Tablet,2026-06-26
+CUST0221,Jennifer Flores,42,Female,50000,Sports & Outdoors,184.08,0,5,4.1,92,49,Camping Tent,2026-03-29
+CUST0222,Mark Torres,52,Male,45452,Beauty,223.6,1,13,3.4,9,74,Hair Dryer,2026-06-20
+CUST0223,Patricia Lewis,47,Male,74226,Home & Kitchen,239.85,1,4,3.1,138,29,Desk Lamp,2026-02-11
+CUST0224,Michelle Lopez,44,Male,21272,Beauty,158.42,1,6,4.6,36,69,Face Serum,2026-05-24
+CUST0225,Donna Hernandez,45,Female,44825,Home & Kitchen,311.66,1,10,5.0,7,84,Vacuum Cleaner,2026-06-22
+CUST0226,Nancy Baker,22,Male,27666,Home & Kitchen,162.78,1,9,4.6,157,34,Coffee Maker,2026-01-23
+CUST0227,Kimberly Baker,37,Female,27049,Sports & Outdoors,336.56,1,22,4.9,25,84,Dumbbells Set,2026-06-04
+CUST0228,Emily Nelson,46,Male,85314,Home & Kitchen,127.64,0,3,4.9,40,10,Desk Lamp,2026-05-20
+CUST0229,Betty Rodriguez,46,Male,40181,Beauty,403.58,1,14,3.3,78,87,Eye Palette,2026-04-12
+CUST0230,William Nelson,38,Male,61505,Beauty,287.43,1,7,3.2,30,45,Hair Dryer,2026-05-30
+CUST0231,Lisa Martin,36,Male,58775,Home & Kitchen,234.72,1,5,4.8,28,33,Vacuum Cleaner,2026-06-01
+CUST0232,William Martinez,42,Male,22025,Electronics,278.03,1,14,3.5,23,78,Bluetooth Speaker,2026-06-06
+CUST0233,Melissa King,24,Male,60571,Sports & Outdoors,116.89,1,5,4.0,235,42,Dumbbells Set,2025-11-06
+CUST0234,Elizabeth Hernandez,31,Male,55425,Sports & Outdoors,182.04,0,1,4.8,328,22,Dumbbells Set,2025-08-05
+CUST0235,John Clark,47,Female,78265,Clothing,197.3,1,12,3.5,1,56,Sneakers,2026-06-28
+CUST0236,Timothy Mitchell,19,Female,33507,Clothing,459.92,0,10,3.9,101,93,Jacket,2026-03-20
+CUST0237,Donald Gonzalez,27,Female,79935,Sports & Outdoors,188.23,1,10,3.8,1,67,Running Shoes,2026-06-28
+CUST0238,Charles Roberts,58,Female,75507,Beauty,197.59,0,4,4.3,18,43,Perfume,2026-06-11
+CUST0239,Joshua Rodriguez,27,Female,94376,Beauty,450.5,1,14,5.0,111,83,Lipstick Set,2026-03-10
+CUST0240,Michael Rivera,42,Male,44689,Clothing,238.31,1,15,4.2,37,92,Jacket,2026-05-23
+CUST0241,Steven Martinez,28,Female,115977,Clothing,573.22,1,11,5.0,54,96,Sneakers,2026-05-06
+CUST0242,Mary Clark,51,Male,33630,Home & Kitchen,387.22,1,11,3.5,39,82,Air Fryer,2026-05-21
+CUST0243,Jennifer White,31,Male,121074,Electronics,368.4,1,4,2.9,130,70,Tablet,2026-02-19
+CUST0244,Elizabeth Rodriguez,41,Male,32290,Beauty,263.48,1,8,3.8,7,82,Eye Palette,2026-06-22
+CUST0245,Timothy Rivera,47,Female,82565,Electronics,261.91,1,12,3.7,43,58,Smartphone,2026-05-17
+CUST0246,Susan Martinez,35,Female,128735,Home & Kitchen,461.57,1,14,3.9,70,84,Air Fryer,2026-04-20
+CUST0247,Patricia Thomas,33,Female,74421,Sports & Outdoors,161.47,1,4,4.4,101,40,Running Shoes,2026-03-20
+CUST0248,Ashley Hill,39,Male,56454,Sports & Outdoors,172.89,0,5,4.4,4,37,Dumbbells Set,2026-06-25
+CUST0249,Charles Ramirez,21,Male,58782,Clothing,372.56,1,10,5.0,40,68,Sweater,2026-05-20
+CUST0250,Kevin Nelson,51,Male,56867,Home & Kitchen,299.49,0,6,4.0,80,52,Coffee Maker,2026-04-10
+CUST0251,Paul Allen,32,Male,46870,Beauty,92.52,1,4,4.3,43,67,Moisturizer,2026-05-17
+CUST0252,Lisa Taylor,55,Male,27598,Electronics,254.27,1,12,5.0,97,60,Smartwatch,2026-03-24
+CUST0253,Kevin Green,37,Male,69370,Home & Kitchen,87.4,1,2,4.7,118,7,Air Fryer,2026-03-03
+CUST0254,Paul Perez,35,Male,55550,Beauty,83.37,1,3,4.5,41,29,Eye Palette,2026-05-19
+CUST0255,Barbara Rodriguez,59,Male,61757,Beauty,169.5,1,1,3.4,156,24,Moisturizer,2026-01-24
+CUST0256,John Gonzalez,41,Male,21993,Home & Kitchen,435.77,1,13,4.3,37,86,Dinnerware Set,2026-05-23
+CUST0257,Paul Walker,54,Female,101891,Clothing,391.41,1,12,4.4,98,75,Jacket,2026-03-23
+CUST0258,Deborah Brown,60,Female,24694,Home & Kitchen,218.9,1,8,4.7,12,76,Vacuum Cleaner,2026-06-17
+CUST0259,Melissa Lewis,33,Female,47235,Clothing,244.86,1,15,5.0,68,77,Sneakers,2026-04-22
+CUST0260,Lisa King,49,Female,59521,Beauty,105.88,1,2,4.4,128,12,Moisturizer,2026-02-21
+CUST0261,Barbara Wright,43,Female,27939,Electronics,362.41,1,15,4.5,3,83,Smartwatch,2026-06-26
+CUST0262,Karen Lewis,26,Female,120264,Beauty,334.89,1,11,4.4,54,70,Lipstick Set,2026-05-06
+CUST0263,George Thompson,46,Female,46643,Electronics,319.87,1,8,4.3,3,71,Smartphone,2026-06-26
+CUST0264,Betty White,51,Male,61831,Clothing,121.82,0,3,4.0,34,29,Sweater,2026-05-26
+CUST0265,Mark Williams,23,Male,91006,Home & Kitchen,550.84,1,15,4.5,27,92,Blender,2026-06-02
+CUST0266,Andrew Williams,40,Male,73238,Home & Kitchen,287.09,1,13,5.0,13,69,Blender,2026-06-16
+CUST0267,Robert Torres,46,Male,87165,Beauty,156.91,1,12,4.2,51,46,Lipstick Set,2026-05-09
+CUST0268,Jessica Davis,51,Male,90164,Beauty,141.84,1,7,3.8,1,24,Hair Dryer,2026-06-28
+CUST0269,Kimberly Davis,44,Female,98963,Beauty,205.8,0,6,4.4,241,25,Perfume,2025-10-31
+CUST0270,Charles Hall,59,Female,30647,Clothing,239.63,1,13,3.8,134,61,T-Shirt,2026-02-15
+CUST0271,Amanda Lewis,41,Male,75621,Home & Kitchen,120.72,1,6,4.0,24,18,Desk Lamp,2026-06-05
+CUST0272,Robert Scott,35,Female,42270,Clothing,50.42,0,3,3.8,14,13,Dress,2026-06-15
+CUST0273,Brian Green,28,Male,35558,Sports & Outdoors,111.39,1,3,4.3,62,25,Dumbbells Set,2026-04-28
+CUST0274,Richard Rodriguez,44,Male,52212,Electronics,162.8,0,5,3.5,56,29,Smartwatch,2026-05-04
+CUST0275,Lisa Robinson,48,Male,52279,Electronics,321.06,1,14,3.9,129,49,Smartphone,2026-02-20
+CUST0276,Amanda Campbell,49,Female,66272,Beauty,316.07,1,7,3.9,19,46,Hair Dryer,2026-06-10
+CUST0277,Christopher Adams,18,Male,76466,Sports & Outdoors,144.2,1,8,4.3,38,39,Water Bottle,2026-05-22
+CUST0278,Deborah Scott,31,Male,77427,Clothing,131.99,0,3,4.2,27,7,Sneakers,2026-06-02
+CUST0279,Patricia Davis,33,Male,27897,Clothing,255.51,0,8,4.3,20,60,Jacket,2026-06-09
+CUST0280,Joseph Thompson,30,Female,47006,Home & Kitchen,70.03,0,9,2.8,2,32,Air Fryer,2026-06-27
+CUST0281,Kimberly Moore,30,Male,70423,Sports & Outdoors,267.84,1,6,4.6,1,56,Backpack,2026-06-28
+CUST0282,Michelle Hernandez,19,Male,93473,Sports & Outdoors,437.64,1,11,3.6,13,91,Camping Tent,2026-06-16
+CUST0283,Nancy Torres,32,Male,79857,Electronics,188.52,1,5,3.8,1,27,Smartphone,2026-06-28
+CUST0284,Michelle Roberts,39,Female,81009,Sports & Outdoors,220.24,1,14,4.1,96,43,Running Shoes,2026-03-25
+CUST0285,Mary Young,48,Female,89604,Home & Kitchen,209.79,1,8,4.0,7,45,Vacuum Cleaner,2026-06-22
+CUST0286,Carol Sanchez,41,Female,56018,Electronics,300.28,1,8,2.3,56,68,Wireless Headphones,2026-05-04
+CUST0287,Donald Robinson,47,Male,37336,Clothing,406.19,1,6,4.5,6,91,Jacket,2026-06-23
+CUST0288,Christopher Campbell,26,Female,78210,Clothing,128.41,1,3,4.5,43,17,Jacket,2026-05-17
+CUST0289,Michael Lee,52,Male,54795,Home & Kitchen,144.27,1,10,4.3,160,60,Vacuum Cleaner,2026-01-20
+CUST0290,Michael Brown,41,Female,93585,Sports & Outdoors,167.96,1,1,4.6,168,24,Running Shoes,2026-01-12
+CUST0291,David Lee,36,Female,130380,Clothing,580.43,0,13,4.5,7,83,Sneakers,2026-06-22
+CUST0292,Sandra Young,18,Female,87532,Electronics,302.95,1,6,4.4,16,63,Laptop,2026-06-13
+CUST0293,Jessica Wilson,18,Female,147648,Home & Kitchen,217.14,1,12,3.9,10,93,Vacuum Cleaner,2026-06-19
+CUST0294,Michelle Baker,19,Female,45227,Electronics,363.66,1,14,3.8,32,67,Smartphone,2026-05-28
+CUST0295,Thomas Campbell,42,Female,73197,Home & Kitchen,106.01,1,1,4.4,72,8,Coffee Maker,2026-04-18
+CUST0296,Andrew Scott,24,Male,39692,Home & Kitchen,522.54,1,7,4.4,3,93,Coffee Maker,2026-06-26
+CUST0297,Mark Carter,45,Female,82354,Sports & Outdoors,157.35,0,7,3.7,42,24,Camping Tent,2026-05-18
+CUST0298,William Miller,58,Female,39744,Home & Kitchen,179.58,0,7,3.9,40,62,Dinnerware Set,2026-05-20
+CUST0299,Timothy Martinez,42,Male,87372,Beauty,432.15,1,9,5.0,40,67,Hair Dryer,2026-05-20
+CUST0300,John Rodriguez,29,Female,83770,Sports & Outdoors,161.72,1,9,4.3,34,26,Running Shoes,2026-05-26
+CUST0301,Steven Rodriguez,18,Female,51395,Home & Kitchen,99.68,1,5,3.7,35,6,Air Fryer,2026-05-25
+CUST0302,Donna Mitchell,57,Female,77521,Sports & Outdoors,144.83,1,5,4.4,114,39,Backpack,2026-03-07
+CUST0303,Amanda Torres,27,Female,50663,Electronics,181.83,1,8,4.3,3,58,Smartwatch,2026-06-26
+CUST0304,Linda Clark,39,Female,63700,Electronics,121.87,1,1,3.9,161,16,Bluetooth Speaker,2026-01-19
+CUST0305,Michelle Roberts,36,Male,66436,Sports & Outdoors,155.79,1,6,4.1,5,22,Running Shoes,2026-06-24
+CUST0306,Kenneth Campbell,52,Female,146395,Clothing,477.93,1,18,3.8,26,76,T-Shirt,2026-06-03
+CUST0307,Brian Davis,48,Male,95846,Home & Kitchen,98.88,1,10,3.9,33,76,Vacuum Cleaner,2026-05-27
+CUST0308,Brian Wilson,41,Female,82217,Sports & Outdoors,283.01,0,5,4.0,29,61,Running Shoes,2026-05-31
+CUST0309,Melissa Campbell,26,Male,61123,Sports & Outdoors,164.11,0,4,3.9,107,24,Dumbbells Set,2026-03-14
+CUST0310,Kevin Walker,44,Female,44730,Clothing,336.39,0,10,3.7,14,73,Sneakers,2026-06-15
+CUST0311,Nancy Wright,48,Female,84644,Home & Kitchen,380.27,1,11,3.7,127,45,Dinnerware Set,2026-02-22
+CUST0312,Jessica Moore,45,Female,27590,Home & Kitchen,303.78,1,15,4.6,27,90,Blender,2026-06-02
+CUST0313,Brian Rivera,46,Female,32871,Home & Kitchen,223.93,0,13,4.5,50,69,Dinnerware Set,2026-05-10
+CUST0314,George Moore,28,Female,94196,Sports & Outdoors,443.49,1,9,4.3,124,73,Running Shoes,2026-02-25
+CUST0315,Betty Thompson,32,Male,20410,Home & Kitchen,173.85,1,10,5.0,5,62,Desk Lamp,2026-06-24
+CUST0316,Mark Adams,18,Female,55880,Clothing,123.07,0,10,3.9,27,32,Jeans,2026-06-02
+CUST0317,Sarah Scott,45,Female,134359,Sports & Outdoors,566.68,1,13,3.4,4,87,Camping Tent,2026-06-25
+CUST0318,Jessica Brown,40,Male,54137,Electronics,275.36,1,1,4.5,88,49,Smartphone,2026-04-02
+CUST0319,Amanda Walker,22,Male,50515,Clothing,271.91,0,6,5.0,25,53,T-Shirt,2026-06-04
+CUST0320,David Clark,37,Female,71274,Clothing,256.8,1,8,4.7,61,65,Jacket,2026-04-29
+CUST0321,Michelle Brown,24,Male,55328,Clothing,268.63,0,9,3.5,36,57,Sweater,2026-05-24
+CUST0322,John Lopez,50,Female,80246,Clothing,113.69,0,2,3.5,6,10,T-Shirt,2026-06-23
+CUST0323,Betty Young,40,Male,59438,Home & Kitchen,154.79,1,4,3.3,36,21,Coffee Maker,2026-05-24
+CUST0324,Andrew Hill,48,Male,80582,Home & Kitchen,254.45,1,6,4.4,220,29,Blender,2025-11-21
+CUST0325,Michelle Wright,25,Female,68950,Clothing,212.22,1,4,3.8,83,25,Sweater,2026-04-07
+CUST0326,Richard Davis,36,Female,94342,Beauty,254.89,1,11,4.1,20,79,Eye Palette,2026-06-09
+CUST0327,Barbara Smith,18,Female,19668,Sports & Outdoors,155.32,0,5,3.6,62,24,Camping Tent,2026-04-28
+CUST0328,Barbara Flores,55,Female,97107,Sports & Outdoors,123.98,1,3,3.9,6,17,Water Bottle,2026-06-23
+CUST0329,Kevin Miller,63,Male,79858,Beauty,101.43,0,6,4.7,13,31,Lipstick Set,2026-06-16
+CUST0330,James Taylor,35,Female,37870,Home & Kitchen,331.49,1,11,4.3,2,62,Blender,2026-06-27
+CUST0331,George Torres,43,Male,37419,Home & Kitchen,339.43,1,11,5.0,16,92,Desk Lamp,2026-06-13
+CUST0332,Kevin Davis,22,Female,21636,Beauty,283.97,1,9,4.6,1,80,Eye Palette,2026-06-28
+CUST0333,Amanda Roberts,43,Female,73520,Home & Kitchen,253.05,1,12,4.9,67,47,Blender,2026-04-23
+CUST0334,Joseph Rodriguez,39,Female,105874,Sports & Outdoors,405.74,1,9,3.6,7,89,Water Bottle,2026-06-22
+CUST0335,Kimberly Walker,31,Male,57462,Sports & Outdoors,30.37,1,4,5.0,7,16,Yoga Mat,2026-06-22
+CUST0336,Dorothy Rivera,58,Female,151462,Sports & Outdoors,472.29,1,14,3.3,99,86,Yoga Mat,2026-03-22
+CUST0337,Kimberly Allen,32,Male,53087,Clothing,114.04,1,7,4.2,1,40,Jeans,2026-06-28
+CUST0338,Dorothy Lewis,51,Male,66431,Sports & Outdoors,225.99,1,8,4.1,6,52,Running Shoes,2026-06-23
+CUST0339,Steven Lewis,43,Male,77101,Sports & Outdoors,320.35,1,9,4.1,34,54,Running Shoes,2026-05-26
+CUST0340,Patricia Scott,30,Female,79234,Home & Kitchen,326.02,1,8,4.3,365,49,Desk Lamp,2025-06-29
+CUST0341,Thomas Smith,42,Male,65840,Electronics,271.55,1,8,3.4,19,39,Laptop,2026-06-10
+CUST0342,Robert Wright,52,Male,63638,Electronics,167.29,1,6,3.5,53,21,Laptop,2026-05-07
+CUST0343,Anthony Lopez,42,Male,113673,Beauty,159.1,0,2,4.0,94,13,Lipstick Set,2026-03-27
+CUST0344,Matthew Lewis,27,Female,38770,Sports & Outdoors,360.94,1,17,2.6,1,79,Dumbbells Set,2026-06-28
+CUST0345,Daniel Davis,40,Male,89114,Beauty,259.52,1,6,4.3,25,31,Hair Dryer,2026-06-04
+CUST0346,Joseph Smith,44,Male,51477,Beauty,190.16,0,1,3.4,18,22,Eye Palette,2026-06-11
+CUST0347,Margaret Wright,20,Female,44411,Clothing,117.77,1,1,3.9,112,13,Sneakers,2026-03-09
+CUST0348,Sarah Gonzalez,50,Male,155292,Beauty,630.82,1,12,3.2,134,70,Hair Dryer,2026-02-15
+CUST0349,Mary Thomas,45,Male,93445,Sports & Outdoors,334.59,1,8,4.4,86,76,Yoga Mat,2026-04-04
+CUST0350,Carol Rivera,62,Male,27171,Electronics,264.19,1,12,4.7,127,86,Laptop,2026-02-22
+CUST0351,Paul Wilson,44,Male,111236,Home & Kitchen,515.56,1,23,4.7,3,92,Air Fryer,2026-06-26
+CUST0352,George Torres,52,Female,73002,Home & Kitchen,111.2,1,9,4.1,108,42,Air Fryer,2026-03-13
+CUST0353,Elizabeth Nelson,19,Male,52497,Home & Kitchen,217.38,1,14,3.8,8,52,Coffee Maker,2026-06-21
+CUST0354,Emily Mitchell,49,Male,84456,Beauty,213.84,1,12,4.3,4,39,Hair Dryer,2026-06-25
+CUST0355,Daniel Adams,35,Female,92597,Home & Kitchen,142.29,1,10,3.9,164,30,Desk Lamp,2026-01-16
+CUST0356,Elizabeth Martin,52,Female,115408,Sports & Outdoors,383.89,1,13,4.3,1,95,Running Shoes,2026-06-28
+CUST0357,Joseph Martin,38,Male,72809,Electronics,118.19,1,5,3.6,76,23,Bluetooth Speaker,2026-04-14
+CUST0358,Anthony Scott,37,Male,30715,Home & Kitchen,90.31,1,16,4.7,34,72,Air Fryer,2026-05-26
+CUST0359,Jennifer Lewis,35,Female,136420,Clothing,260.36,1,16,3.0,56,87,T-Shirt,2026-05-04
+CUST0360,Carol Hill,26,Male,79408,Clothing,172.96,0,6,3.6,5,18,Sweater,2026-06-24
+CUST0361,Kimberly Wilson,33,Female,26589,Home & Kitchen,194.32,0,7,4.4,28,60,Blender,2026-06-01
+CUST0362,James Wilson,55,Male,82111,Electronics,144.6,0,4,3.8,225,8,Tablet,2025-11-16
+CUST0363,Donald Thomas,41,Male,34496,Clothing,289.61,1,18,4.6,31,94,Sweater,2026-05-29
+CUST0364,Charles Harris,20,Female,82754,Home & Kitchen,178.93,1,5,3.6,35,46,Blender,2026-05-25
+CUST0365,Steven Young,18,Female,97476,Beauty,420.55,1,12,3.9,4,97,Lipstick Set,2026-06-25
+CUST0366,Lisa Lee,33,Female,134443,Clothing,437.22,1,12,3.8,146,73,Dress,2026-02-03
+CUST0367,Thomas Scott,45,Female,25064,Clothing,337.23,1,18,3.9,10,89,Jacket,2026-06-19
+CUST0368,Andrew Thomas,27,Female,65732,Home & Kitchen,285.82,0,8,3.6,31,54,Blender,2026-05-29
+CUST0369,Ashley Campbell,31,Female,60959,Home & Kitchen,288.93,1,3,4.3,25,68,Air Fryer,2026-06-04
+CUST0370,Paul Young,33,Male,66539,Sports & Outdoors,246.52,0,9,3.8,35,34,Camping Tent,2026-05-25
+CUST0371,Dorothy Williams,50,Male,53655,Electronics,114.05,1,3,3.4,28,15,Smartphone,2026-06-01
+CUST0372,Kenneth Anderson,49,Male,55423,Electronics,102.45,1,5,4.9,208,23,Wireless Headphones,2025-12-03
+CUST0373,Lisa Brown,53,Female,51013,Electronics,233.98,1,6,4.0,147,59,Smartphone,2026-02-02
+CUST0374,Anthony Smith,37,Male,54929,Home & Kitchen,229.4,0,9,5.0,227,45,Dinnerware Set,2025-11-14
+CUST0375,Mary Allen,45,Female,102641,Clothing,130.24,0,11,4.0,37,31,T-Shirt,2026-05-23
+CUST0376,Dorothy Martinez,51,Male,115427,Sports & Outdoors,458.53,1,16,4.4,50,93,Water Bottle,2026-05-10
+CUST0377,Sarah Sanchez,31,Male,32056,Beauty,452.77,1,11,3.9,7,83,Face Serum,2026-06-22
+CUST0378,Brian Anderson,41,Female,58162,Electronics,209.38,0,11,5.0,17,45,Tablet,2026-06-12
+CUST0379,Michelle Carter,49,Male,128546,Beauty,452.61,1,10,5.0,3,74,Face Serum,2026-06-26
+CUST0380,Patricia Green,50,Male,66755,Electronics,122.3,0,6,2.7,55,22,Laptop,2026-05-05
+CUST0381,Michelle Perez,44,Male,66485,Electronics,99.13,1,1,4.4,38,21,Wireless Headphones,2026-05-22
+CUST0382,Brian Torres,51,Female,40007,Electronics,306.24,1,9,4.6,58,75,Tablet,2026-05-02
+CUST0383,Paul Torres,33,Male,127272,Home & Kitchen,305.13,0,11,4.3,119,86,Coffee Maker,2026-03-02
+CUST0384,Emily Martinez,42,Female,78873,Home & Kitchen,118.13,1,7,4.3,152,27,Air Fryer,2026-01-28
+CUST0385,Andrew Harris,61,Female,33131,Clothing,139.0,1,11,4.6,68,69,Dress,2026-04-22
+CUST0386,Steven Mitchell,37,Female,113542,Beauty,452.83,1,17,3.9,2,96,Perfume,2026-06-27
+CUST0387,Nancy Hill,38,Female,77089,Home & Kitchen,153.65,0,2,3.1,176,23,Coffee Maker,2026-01-04
+CUST0388,Mark Young,29,Male,35147,Beauty,346.08,1,8,3.7,1,86,Face Serum,2026-06-28
+CUST0389,Emily Nelson,37,Female,149079,Sports & Outdoors,364.41,1,11,4.0,36,77,Water Bottle,2026-05-24
+CUST0390,Amanda Jones,23,Male,23198,Beauty,290.16,1,15,3.9,57,72,Eye Palette,2026-05-03
+CUST0391,Elizabeth Mitchell,48,Female,33669,Electronics,239.03,1,17,4.7,34,76,Smartphone,2026-05-26
+CUST0392,Karen Lewis,28,Female,36547,Electronics,166.34,1,1,5.0,298,30,Wireless Headphones,2025-09-04
+CUST0393,Margaret Lewis,54,Female,95580,Electronics,419.72,1,8,4.5,45,89,Smartwatch,2026-05-15
+CUST0394,Joshua Hill,49,Female,72444,Electronics,166.23,1,4,4.6,108,24,Smartwatch,2026-03-13
+CUST0395,Deborah Garcia,27,Male,80258,Clothing,295.19,1,5,3.3,9,51,Dress,2026-06-20
+CUST0396,William Moore,45,Female,32765,Clothing,410.64,1,17,4.0,31,79,T-Shirt,2026-05-29
+CUST0397,Sarah Clark,35,Female,83182,Electronics,228.86,1,10,4.4,39,39,Smartwatch,2026-05-21
+CUST0398,Jessica Campbell,26,Female,89317,Clothing,376.34,1,11,3.8,3,57,Sneakers,2026-06-26
+CUST0399,Karen Smith,35,Female,25040,Sports & Outdoors,234.95,1,7,4.0,52,72,Running Shoes,2026-05-08
+CUST0400,Nancy Lewis,58,Female,66429,Sports & Outdoors,230.93,1,14,4.2,135,52,Dumbbells Set,2026-02-14
+CUST0401,Joshua Hall,28,Male,71988,Clothing,228.28,0,9,4.3,9,49,Sneakers,2026-06-20
+CUST0402,Charles Mitchell,49,Female,65320,Clothing,112.13,1,5,3.8,223,19,Jacket,2025-11-18
+CUST0403,Betty White,59,Male,60856,Clothing,136.14,0,2,4.7,128,34,Sweater,2026-02-21
+CUST0404,Barbara Baker,36,Male,50380,Beauty,117.25,1,2,4.1,217,23,Eye Palette,2025-11-24
+CUST0405,Charles Hall,53,Male,35604,Beauty,124.9,1,7,3.9,322,19,Eye Palette,2025-08-11
+CUST0406,Kenneth Martin,40,Male,28476,Clothing,277.44,1,5,3.7,29,69,Dress,2026-05-31
+CUST0407,Matthew Jones,18,Female,41108,Beauty,84.33,1,5,3.8,176,14,Hair Dryer,2026-01-04
+CUST0408,Steven Hall,34,Female,60305,Home & Kitchen,299.54,0,11,4.6,83,50,Desk Lamp,2026-04-07
+CUST0409,Paul Hill,41,Male,132793,Clothing,349.75,1,11,4.4,22,80,Dress,2026-06-07
+CUST0410,David Adams,36,Male,81760,Beauty,347.85,0,4,3.8,67,55,Lipstick Set,2026-04-23
+CUST0411,Margaret Miller,18,Male,157687,Clothing,579.9,1,14,4.2,15,86,Sweater,2026-06-14
+CUST0412,Kimberly Nguyen,36,Male,65779,Beauty,348.97,1,19,3.9,21,65,Face Serum,2026-06-08
+CUST0413,Emily Hall,61,Male,28204,Electronics,197.58,1,11,3.4,13,85,Laptop,2026-06-16
+CUST0414,Anthony Garcia,30,Male,43501,Clothing,108.84,1,8,2.8,77,34,Jacket,2026-04-13
+CUST0415,Sandra Wilson,28,Female,45248,Electronics,249.75,1,7,4.8,7,61,Laptop,2026-06-22
+CUST0416,Mark Lee,26,Male,26406,Electronics,215.9,1,10,4.5,172,74,Smartphone,2026-01-08
+CUST0417,Michelle Miller,24,Male,35607,Clothing,118.67,1,4,4.3,120,20,Sweater,2026-03-01
+CUST0418,David Perez,37,Female,66891,Clothing,146.22,0,5,4.6,365,14,Sneakers,2025-06-29
+CUST0419,Barbara Green,46,Female,38290,Sports & Outdoors,402.9,1,14,3.7,18,92,Dumbbells Set,2026-06-11
+CUST0420,Margaret Harris,48,Male,49941,Clothing,235.62,0,4,4.7,17,31,Jacket,2026-06-12
+CUST0421,Robert Torres,18,Male,40712,Sports & Outdoors,59.97,1,6,4.0,13,12,Dumbbells Set,2026-06-16
+CUST0422,Richard Robinson,50,Male,37320,Beauty,463.65,0,6,2.6,13,82,Hair Dryer,2026-06-16
+CUST0423,Christopher Hill,24,Female,77665,Sports & Outdoors,119.95,1,7,5.0,17,62,Yoga Mat,2026-06-12
+CUST0424,Sandra Flores,33,Male,53247,Home & Kitchen,113.23,0,4,4.5,105,16,Dinnerware Set,2026-03-16
+CUST0425,Carol Rodriguez,27,Female,155147,Home & Kitchen,508.19,1,22,4.7,86,70,Coffee Maker,2026-04-04
+CUST0426,Brian Martinez,53,Female,55133,Clothing,220.16,1,10,4.1,4,57,Sweater,2026-06-25
+CUST0427,Barbara Young,37,Male,69114,Beauty,299.31,1,5,4.9,66,47,Lipstick Set,2026-04-24
+CUST0428,Christopher Lewis,18,Male,15000,Electronics,49.33,1,4,4.4,90,7,Laptop,2026-03-31
+CUST0429,Matthew Scott,35,Female,63695,Beauty,265.36,1,5,3.9,121,54,Face Serum,2026-02-28
+CUST0430,Mark Young,53,Male,112871,Electronics,240.48,1,13,4.5,54,80,Wireless Headphones,2026-05-06
+CUST0431,Sarah Anderson,25,Female,114673,Beauty,405.62,1,12,3.6,5,73,Hair Dryer,2026-06-24
+CUST0432,Deborah Young,41,Male,74731,Home & Kitchen,353.42,1,8,4.4,10,62,Dinnerware Set,2026-06-19
+CUST0433,Lisa Wright,27,Male,61800,Beauty,126.22,1,2,4.1,74,12,Hair Dryer,2026-04-16
+CUST0434,Margaret Miller,23,Male,24702,Electronics,430.79,1,10,4.4,19,83,Laptop,2026-06-10
+CUST0435,Jennifer Lewis,26,Male,31712,Clothing,113.48,0,5,4.0,341,21,Jeans,2025-07-23
+CUST0436,Emily Hall,45,Female,78957,Sports & Outdoors,127.84,1,2,3.7,10,25,Camping Tent,2026-06-19
+CUST0437,Donna Rodriguez,54,Male,65687,Electronics,105.65,1,1,3.6,20,9,Bluetooth Speaker,2026-06-09
+CUST0438,Sarah Hill,54,Male,36118,Home & Kitchen,411.04,1,10,5.0,22,83,Blender,2026-06-07
+CUST0439,Steven Baker,40,Male,148267,Beauty,552.78,0,11,3.6,2,98,Moisturizer,2026-06-27
+CUST0440,Michelle Rodriguez,39,Male,31485,Home & Kitchen,181.35,1,10,2.9,104,82,Air Fryer,2026-03-17
+CUST0441,Carol Sanchez,42,Female,107698,Home & Kitchen,392.76,1,12,4.0,14,71,Desk Lamp,2026-06-15
+CUST0442,Mark Jones,55,Male,55843,Home & Kitchen,324.65,0,8,3.4,17,63,Desk Lamp,2026-06-12
+CUST0443,Lisa Robinson,40,Female,47474,Electronics,285.71,1,8,4.3,4,77,Tablet,2026-06-25
+CUST0444,Sandra Green,47,Female,69233,Sports & Outdoors,117.28,1,6,3.7,7,16,Running Shoes,2026-06-22
+CUST0445,Margaret Wilson,46,Female,34902,Home & Kitchen,500.21,1,16,3.8,13,89,Blender,2026-06-16
+CUST0446,William Torres,30,Female,60943,Electronics,117.49,1,7,4.1,104,15,Smartphone,2026-03-17
+CUST0447,Sandra Johnson,24,Male,45194,Clothing,56.92,0,3,3.7,363,7,Sneakers,2025-07-01
+CUST0448,Margaret Gonzalez,55,Male,62314,Home & Kitchen,66.34,0,1,5.0,60,9,Air Fryer,2026-04-30
+CUST0449,Sarah Garcia,32,Female,41966,Home & Kitchen,304.9,1,7,4.9,51,68,Desk Lamp,2026-05-09
+CUST0450,David Brown,34,Female,60332,Clothing,244.84,1,10,5.0,54,65,Sneakers,2026-05-06
+CUST0451,Amanda Miller,18,Male,36975,Electronics,338.72,1,16,4.9,18,92,Wireless Headphones,2026-06-11
+CUST0452,Dorothy Baker,36,Female,107207,Home & Kitchen,483.88,0,14,4.0,18,96,Coffee Maker,2026-06-11
+CUST0453,Margaret Hall,34,Male,53965,Clothing,342.57,1,9,3.9,21,56,Sneakers,2026-06-08
+CUST0454,Michael Miller,26,Female,48975,Home & Kitchen,191.92,1,12,4.5,60,66,Air Fryer,2026-04-30
+CUST0455,Timothy Rodriguez,48,Male,95503,Sports & Outdoors,508.81,1,14,3.7,11,79,Yoga Mat,2026-06-18
+CUST0456,David Lewis,30,Female,33923,Clothing,74.35,0,1,4.2,123,12,Sneakers,2026-02-26
+CUST0457,Mark Wilson,34,Male,68062,Clothing,112.26,0,1,4.9,41,9,T-Shirt,2026-05-19
+CUST0458,Matthew Thompson,53,Female,44328,Clothing,294.0,1,14,4.5,104,74,Jeans,2026-03-17
+CUST0459,Jennifer Thomas,30,Female,66887,Electronics,148.89,0,4,4.6,94,29,Tablet,2026-03-27
+CUST0460,Susan King,38,Male,65897,Home & Kitchen,222.69,1,3,4.4,6,32,Desk Lamp,2026-06-23
+CUST0461,Jessica Young,38,Female,143560,Beauty,482.05,1,14,3.5,118,84,Eye Palette,2026-03-03
+CUST0462,Dorothy Smith,28,Female,55510,Clothing,162.14,0,7,3.7,9,23,Sneakers,2026-06-20
+CUST0463,Andrew Clark,51,Female,84246,Clothing,204.43,0,7,3.9,83,38,Sneakers,2026-04-07
+CUST0464,Deborah Jones,47,Male,84947,Electronics,235.91,1,5,4.7,57,39,Smartwatch,2026-05-03
+CUST0465,Patricia Sanchez,45,Female,71427,Sports & Outdoors,237.98,1,11,4.8,8,48,Running Shoes,2026-06-21
+CUST0466,Betty Garcia,27,Male,33820,Home & Kitchen,275.2,1,11,4.0,22,70,Coffee Maker,2026-06-07
+CUST0467,Susan Martinez,44,Female,31320,Electronics,254.9,1,13,3.1,63,69,Smartwatch,2026-04-27
+CUST0468,George Thomas,37,Male,43275,Beauty,190.47,1,13,4.3,93,71,Moisturizer,2026-03-28
+CUST0469,Joshua Brown,41,Female,64101,Clothing,317.11,1,7,3.9,154,60,T-Shirt,2026-01-26
+CUST0470,William Hall,18,Male,139167,Home & Kitchen,408.04,1,8,4.2,233,89,Dinnerware Set,2025-11-08
+CUST0471,George Taylor,45,Male,35291,Home & Kitchen,247.46,0,9,3.6,38,70,Desk Lamp,2026-05-22
+CUST0472,Deborah Johnson,35,Female,52271,Home & Kitchen,212.17,1,5,4.4,63,32,Dinnerware Set,2026-04-27
+CUST0473,Amanda Torres,66,Male,87847,Sports & Outdoors,235.74,1,5,4.1,117,55,Water Bottle,2026-03-04
+CUST0474,Andrew Hernandez,32,Female,107428,Electronics,380.08,1,5,3.1,2,80,Bluetooth Speaker,2026-06-27
+CUST0475,Linda Anderson,31,Male,148550,Electronics,729.58,1,8,4.8,13,84,Wireless Headphones,2026-06-16
+CUST0476,Lisa Harris,21,Male,98143,Electronics,366.0,1,9,4.7,26,98,Bluetooth Speaker,2026-06-03
+CUST0477,Amanda Mitchell,52,Female,48124,Clothing,302.19,1,17,3.7,2,84,Sneakers,2026-06-27
+CUST0478,Christopher Moore,28,Male,86801,Electronics,227.46,1,8,3.4,28,57,Bluetooth Speaker,2026-06-01
+CUST0479,Patricia Lopez,25,Male,44900,Electronics,110.69,1,3,4.5,365,28,Laptop,2025-06-29
+CUST0480,Sandra Jackson,31,Female,37356,Sports & Outdoors,242.7,1,12,4.2,29,91,Running Shoes,2026-05-31
+CUST0481,Richard Jackson,48,Female,82488,Clothing,270.43,1,6,4.3,17,31,Sneakers,2026-06-12
+CUST0482,Ashley Roberts,51,Male,41131,Sports & Outdoors,151.11,1,3,4.4,356,23,Dumbbells Set,2025-07-08
+CUST0483,Anthony Johnson,38,Male,89256,Electronics,276.86,1,6,3.3,37,38,Smartwatch,2026-05-23
+CUST0484,Kevin Harris,33,Female,147880,Sports & Outdoors,537.52,1,9,4.7,68,86,Dumbbells Set,2026-04-22
+CUST0485,Patricia Martinez,43,Female,121655,Clothing,430.43,1,9,4.0,98,74,Sweater,2026-03-23
+CUST0486,Lisa Robinson,30,Male,78982,Sports & Outdoors,219.07,1,10,5.0,23,45,Dumbbells Set,2026-06-06
+CUST0487,Betty Jones,41,Male,78941,Clothing,256.44,1,9,4.1,2,55,Jeans,2026-06-27
+CUST0488,Christopher Sanchez,41,Female,35261,Home & Kitchen,224.97,1,7,4.4,17,68,Air Fryer,2026-06-12
+CUST0489,Richard Rodriguez,46,Male,135568,Clothing,376.44,1,15,4.0,1,93,Sneakers,2026-06-28
+CUST0490,Anthony Davis,31,Female,59827,Clothing,64.83,1,4,5.0,62,22,Sneakers,2026-04-28
+CUST0491,Thomas Davis,65,Male,114973,Home & Kitchen,494.4,1,13,4.1,126,74,Desk Lamp,2026-02-23
+CUST0492,John Wilson,40,Female,127103,Clothing,348.18,1,12,3.1,67,70,Jacket,2026-04-23
+CUST0493,Patricia Baker,43,Female,22644,Clothing,339.95,0,11,4.7,26,74,T-Shirt,2026-06-03
+CUST0494,Mark Scott,43,Male,151770,Electronics,380.53,1,9,4.5,127,75,Wireless Headphones,2026-02-22
+CUST0495,Patricia Roberts,36,Male,149960,Beauty,397.13,1,11,3.3,55,81,Lipstick Set,2026-05-05
+CUST0496,Michelle Garcia,41,Female,74548,Electronics,97.01,0,10,4.0,12,18,Smartphone,2026-06-17
+CUST0497,Richard Adams,39,Female,55461,Electronics,103.14,1,3,3.8,85,13,Smartwatch,2026-04-05
+CUST0498,Sandra Brown,18,Male,29413,Beauty,157.39,1,3,3.4,101,32,Eye Palette,2026-03-20
+CUST0499,Mary Harris,28,Female,155382,Clothing,600.16,1,14,4.4,21,92,Jeans,2026-06-08
+CUST0500,Mark Martinez,40,Male,69299,Sports & Outdoors,308.08,1,9,4.1,1,56,Dumbbells Set,2026-06-28
+CUST0501,Ashley Clark,46,Female,104082,Home & Kitchen,331.71,1,15,4.1,2,72,Vacuum Cleaner,2026-06-27
+CUST0502,Richard Adams,44,Male,81963,Sports & Outdoors,302.41,0,7,3.8,365,52,Yoga Mat,2025-06-29
+CUST0503,Amanda Thompson,50,Female,72184,Beauty,293.76,0,10,4.0,11,66,Lipstick Set,2026-06-18
+CUST0504,Steven Lee,37,Female,22583,Electronics,211.78,1,11,4.1,30,79,Smartwatch,2026-05-30
+CUST0505,Mary Roberts,36,Female,143270,Beauty,400.58,1,10,4.0,6,90,Hair Dryer,2026-06-23
+CUST0506,Emily Anderson,24,Male,114933,Clothing,208.47,1,12,4.8,1,90,Jacket,2026-06-28
+CUST0507,Melissa Brown,40,Male,86801,Beauty,303.44,0,7,2.9,16,44,Lipstick Set,2026-06-13
+CUST0508,Barbara Lopez,35,Male,62066,Home & Kitchen,255.12,1,9,4.5,8,48,Dinnerware Set,2026-06-21
+CUST0509,Brian Thompson,39,Male,87462,Clothing,267.03,1,4,4.4,34,45,Sneakers,2026-05-26
+CUST0510,Barbara Young,59,Male,97926,Clothing,661.36,1,16,3.5,64,81,Sweater,2026-04-26
+CUST0511,Dorothy Walker,44,Male,40985,Sports & Outdoors,329.88,1,11,3.6,18,74,Dumbbells Set,2026-06-11
+CUST0512,Nancy Rivera,40,Male,85567,Home & Kitchen,153.58,1,4,3.9,258,7,Coffee Maker,2025-10-14
+CUST0513,Emily Rivera,41,Male,84416,Sports & Outdoors,143.68,0,4,3.8,31,30,Water Bottle,2026-05-29
+CUST0514,Lisa Rivera,18,Female,63868,Home & Kitchen,296.26,1,7,4.4,8,61,Blender,2026-06-21
+CUST0515,David Campbell,42,Female,90521,Beauty,175.28,1,4,5.0,1,12,Eye Palette,2026-06-28
+CUST0516,Amanda Scott,20,Female,36304,Sports & Outdoors,212.71,1,18,4.5,15,62,Dumbbells Set,2026-06-14
+CUST0517,George Hall,48,Female,149992,Electronics,422.9,0,9,3.6,56,82,Tablet,2026-05-04
+CUST0518,Betty Roberts,60,Male,96275,Home & Kitchen,355.98,1,10,4.9,33,79,Dinnerware Set,2026-05-27
+CUST0519,Andrew Miller,51,Female,123397,Electronics,406.03,1,12,4.2,7,98,Wireless Headphones,2026-06-22
+CUST0520,Christopher Hernandez,52,Male,70248,Home & Kitchen,118.84,1,5,3.8,208,22,Vacuum Cleaner,2025-12-03
+CUST0521,Susan Thomas,29,Male,46100,Electronics,312.12,1,10,3.4,22,82,Tablet,2026-06-07
+CUST0522,Matthew Lewis,34,Female,30981,Beauty,129.67,0,8,3.6,62,20,Face Serum,2026-04-28
+CUST0523,Daniel Wright,30,Female,126877,Beauty,353.22,1,10,3.9,78,71,Hair Dryer,2026-04-12
+CUST0524,Carol Anderson,32,Male,63348,Electronics,162.86,1,11,4.1,83,46,Smartwatch,2026-04-07
+CUST0525,Thomas Miller,46,Male,22670,Beauty,262.95,1,13,3.5,148,77,Perfume,2026-02-01
+CUST0526,Kimberly Garcia,22,Female,73960,Sports & Outdoors,208.69,0,3,4.2,199,37,Running Shoes,2025-12-12
+CUST0527,Margaret Adams,30,Male,86360,Beauty,329.41,1,8,3.6,10,68,Perfume,2026-06-19
+CUST0528,Nancy Wilson,44,Male,70122,Sports & Outdoors,123.19,0,7,4.8,32,37,Camping Tent,2026-05-28
+CUST0529,Paul Taylor,46,Female,47951,Electronics,213.27,1,10,3.9,122,67,Smartphone,2026-02-27
+CUST0530,Kimberly Young,35,Male,124421,Electronics,368.83,1,11,3.0,1,95,Laptop,2026-06-28
+CUST0531,Kevin Green,22,Female,93664,Electronics,397.3,1,11,4.3,167,76,Wireless Headphones,2026-01-13
+CUST0532,Charles Garcia,30,Female,48501,Home & Kitchen,84.24,0,4,3.4,25,13,Vacuum Cleaner,2026-06-04
+CUST0533,Kevin Taylor,61,Male,51582,Beauty,297.7,1,7,4.7,103,49,Perfume,2026-03-18
+CUST0534,Matthew White,18,Male,82478,Home & Kitchen,284.66,1,11,4.2,8,65,Vacuum Cleaner,2026-06-21
+CUST0535,Joseph Moore,42,Male,91408,Electronics,141.51,1,12,3.3,32,91,Smartphone,2026-05-28
+CUST0536,Paul Clark,38,Male,71253,Beauty,247.28,1,8,4.4,38,48,Hair Dryer,2026-05-22
+CUST0537,Paul Baker,18,Female,79946,Clothing,312.87,1,9,3.3,15,63,Sneakers,2026-06-14
+CUST0538,Betty Rivera,59,Male,86463,Sports & Outdoors,224.6,1,6,4.2,20,47,Backpack,2026-06-09
+CUST0539,Donna Martinez,29,Male,44780,Beauty,114.96,0,4,3.7,125,29,Perfume,2026-02-24
+CUST0540,David Wilson,53,Male,157171,Beauty,459.95,0,12,5.0,30,92,Moisturizer,2026-05-30
+CUST0541,Margaret Gonzalez,45,Male,55581,Home & Kitchen,173.15,0,6,4.0,15,22,Blender,2026-06-14
+CUST0542,Robert Garcia,35,Female,79180,Sports & Outdoors,198.47,0,11,3.2,96,35,Water Bottle,2026-03-25
+CUST0543,Dorothy Robinson,32,Male,66060,Sports & Outdoors,146.46,1,3,3.8,94,23,Backpack,2026-03-27
+CUST0544,Anthony Davis,38,Female,102783,Sports & Outdoors,488.61,1,15,5.0,49,86,Backpack,2026-05-11
+CUST0545,Michael Miller,30,Male,16912,Sports & Outdoors,62.56,0,3,4.7,13,24,Water Bottle,2026-06-16
+CUST0546,Thomas Harris,51,Female,83422,Beauty,230.86,1,3,3.9,25,36,Moisturizer,2026-06-04
+CUST0547,Betty Martinez,43,Female,119113,Home & Kitchen,415.77,1,9,4.6,71,90,Desk Lamp,2026-04-19
+CUST0548,Melissa Walker,45,Female,106497,Electronics,223.66,0,5,3.5,255,32,Smartwatch,2025-10-17
+CUST0549,Karen Martin,34,Female,37309,Electronics,123.24,1,6,3.3,141,25,Wireless Headphones,2026-02-08
+CUST0550,Melissa Lewis,40,Female,41598,Beauty,317.21,1,14,3.2,3,86,Hair Dryer,2026-06-26
+CUST0551,Richard Lewis,47,Male,69606,Beauty,72.25,1,6,3.9,196,20,Eye Palette,2025-12-15
+CUST0552,Dorothy White,18,Male,59670,Clothing,221.82,1,9,4.6,101,51,T-Shirt,2026-03-20
+CUST0553,Steven Sanchez,18,Male,60008,Sports & Outdoors,168.36,1,5,5.0,145,20,Backpack,2026-02-04
+CUST0554,Richard Gonzalez,26,Male,35551,Beauty,219.94,0,13,3.2,8,63,Moisturizer,2026-06-21
+CUST0555,Amanda Gonzalez,45,Female,49161,Beauty,349.39,1,13,4.1,23,90,Hair Dryer,2026-06-06
+CUST0556,Linda Baker,33,Male,38395,Beauty,285.06,1,8,5.0,10,90,Hair Dryer,2026-06-19
+CUST0557,Donald Nguyen,39,Female,45883,Home & Kitchen,298.11,1,15,4.3,128,65,Desk Lamp,2026-02-21
+CUST0558,Jennifer Jackson,44,Male,21515,Clothing,209.52,1,3,5.0,96,61,Sweater,2026-03-25
+CUST0559,Susan Anderson,34,Male,64199,Home & Kitchen,230.93,1,4,4.3,105,46,Desk Lamp,2026-03-16
+CUST0560,Mary Roberts,53,Male,52143,Clothing,129.89,1,7,4.4,54,39,Dress,2026-05-06
+CUST0561,James Anderson,37,Female,64564,Home & Kitchen,251.14,0,7,3.5,214,57,Desk Lamp,2025-11-27
+CUST0562,Michelle Moore,18,Female,43862,Home & Kitchen,98.94,1,5,3.9,7,15,Vacuum Cleaner,2026-06-22
+CUST0563,Sandra Martin,31,Female,79526,Electronics,144.36,0,6,4.3,83,41,Bluetooth Speaker,2026-04-07
+CUST0564,Lisa Scott,46,Female,31888,Electronics,555.31,1,10,2.7,22,84,Laptop,2026-06-07
+CUST0565,Sarah Green,41,Female,76592,Home & Kitchen,125.44,0,5,3.7,220,14,Desk Lamp,2025-11-21
+CUST0566,Michelle Martin,33,Male,127842,Clothing,193.68,1,14,3.9,5,94,T-Shirt,2026-06-24
+CUST0567,Joshua Sanchez,41,Female,75330,Electronics,159.07,1,4,4.3,46,38,Tablet,2026-05-14
+CUST0568,Charles Taylor,60,Female,63016,Electronics,287.23,0,4,3.5,14,38,Bluetooth Speaker,2026-06-15
+CUST0569,Andrew Gonzalez,41,Female,84490,Clothing,132.32,0,3,3.8,119,12,Dress,2026-03-02
+CUST0570,Donald Nelson,20,Female,67867,Clothing,215.13,0,5,4.9,90,43,Dress,2026-03-31
+CUST0571,Barbara Jackson,21,Male,68767,Home & Kitchen,215.71,0,6,3.7,165,47,Desk Lamp,2026-01-15
+CUST0572,Timothy Lopez,30,Female,61184,Clothing,166.27,1,7,4.2,62,39,Jacket,2026-04-28
+CUST0573,Karen Clark,18,Female,38120,Sports & Outdoors,230.33,1,10,3.8,13,90,Water Bottle,2026-06-16
+CUST0574,Linda Walker,35,Male,76232,Sports & Outdoors,168.62,0,4,3.9,212,16,Backpack,2025-11-29
+CUST0575,Robert Walker,18,Male,69886,Beauty,137.14,1,10,3.7,25,58,Hair Dryer,2026-06-04
+CUST0576,Patricia Martinez,51,Male,77141,Home & Kitchen,118.05,0,3,3.4,91,7,Vacuum Cleaner,2026-03-30
+CUST0577,Sandra Martinez,36,Female,76113,Clothing,146.14,1,2,4.2,12,14,T-Shirt,2026-06-17
+CUST0578,Kenneth Lopez,52,Female,61409,Electronics,217.36,1,8,2.7,9,43,Laptop,2026-06-20
+CUST0579,Timothy Roberts,38,Male,83617,Clothing,246.52,1,7,4.8,92,59,Sneakers,2026-03-29
+CUST0580,Deborah Garcia,46,Male,78157,Beauty,453.25,1,10,3.5,31,68,Face Serum,2026-05-29
+CUST0581,Donald Harris,38,Male,127000,Clothing,548.78,1,14,4.8,68,93,Dress,2026-04-22
+CUST0582,James Lee,36,Male,127960,Electronics,415.3,1,13,3.4,23,74,Tablet,2026-06-06
+CUST0583,Joseph Hall,61,Female,32523,Electronics,264.26,1,9,4.1,45,85,Laptop,2026-05-15
+CUST0584,Karen Hernandez,49,Male,57652,Home & Kitchen,112.65,1,3,4.2,45,10,Blender,2026-05-15
+CUST0585,Dorothy Hill,30,Female,57153,Clothing,184.75,0,10,3.8,73,66,Jacket,2026-04-17
+CUST0586,Ashley Thompson,37,Male,150272,Beauty,505.31,1,13,3.6,74,86,Moisturizer,2026-04-16
+CUST0587,George Rodriguez,48,Male,74984,Sports & Outdoors,275.08,1,4,3.9,90,27,Backpack,2026-03-31
+CUST0588,Lisa Rivera,18,Male,33148,Home & Kitchen,309.15,1,11,3.6,19,69,Dinnerware Set,2026-06-10
+CUST0589,Joshua Brown,29,Male,55898,Electronics,212.68,1,8,4.5,36,37,Smartphone,2026-05-24
+CUST0590,Anthony Lewis,48,Female,138496,Home & Kitchen,610.4,1,14,3.7,18,95,Vacuum Cleaner,2026-06-11
+CUST0591,Susan Hall,69,Male,42479,Electronics,372.52,1,15,4.5,2,93,Tablet,2026-06-27
+CUST0592,Donna Hill,47,Male,62468,Electronics,201.2,1,11,4.4,2,45,Bluetooth Speaker,2026-06-27
+CUST0593,Linda Jackson,56,Male,73803,Beauty,99.55,0,3,3.7,252,21,Perfume,2025-10-20
+CUST0594,Deborah Taylor,41,Male,36621,Beauty,344.03,1,20,3.6,20,92,Lipstick Set,2026-06-09
+CUST0595,Kimberly Young,46,Male,58346,Beauty,273.11,1,9,3.7,72,58,Lipstick Set,2026-04-18
+CUST0596,James Nelson,35,Male,50034,Sports & Outdoors,72.56,1,4,4.6,53,12,Camping Tent,2026-05-07
+CUST0597,Jennifer Roberts,49,Male,95072,Electronics,139.75,0,4,3.2,38,23,Smartwatch,2026-05-22
+CUST0598,Sandra Jackson,51,Female,85891,Electronics,238.54,0,6,4.1,58,53,Wireless Headphones,2026-05-02
+CUST0599,Charles White,20,Female,67155,Electronics,215.12,0,5,3.6,80,57,Smartphone,2026-04-10
+CUST0600,John Smith,32,Male,50836,Clothing,124.52,1,12,3.9,64,42,Jacket,2026-04-26
+CUST0601,Mark Flores,21,Female,38565,Electronics,141.29,0,6,3.4,55,31,Smartwatch,2026-05-05
+CUST0602,Barbara Davis,43,Female,83286,Beauty,337.11,0,7,3.5,3,52,Lipstick Set,2026-06-26
+CUST0603,Brian Walker,20,Female,88925,Clothing,158.99,1,2,3.3,222,41,T-Shirt,2025-11-19
+CUST0604,George Brown,39,Male,128051,Sports & Outdoors,608.27,1,4,3.4,19,88,Running Shoes,2026-06-10
+CUST0605,Carol Lewis,49,Male,54186,Home & Kitchen,241.96,1,13,3.3,17,63,Dinnerware Set,2026-06-12
+CUST0606,Carol Campbell,32,Male,69688,Beauty,372.95,0,3,2.7,15,65,Moisturizer,2026-06-14
+CUST0607,Mark Williams,28,Male,23412,Home & Kitchen,376.49,1,8,4.7,129,74,Coffee Maker,2026-02-20
+CUST0608,Carol King,45,Male,73305,Home & Kitchen,151.34,1,6,4.4,79,30,Dinnerware Set,2026-04-11
+CUST0609,Brian Flores,33,Male,64540,Clothing,197.8,1,10,3.9,112,57,Sneakers,2026-03-09
+CUST0610,Carol Adams,33,Female,99028,Sports & Outdoors,350.26,1,10,4.2,20,83,Backpack,2026-06-09
+CUST0611,Michelle Hernandez,25,Female,56816,Clothing,117.78,0,7,4.1,50,32,T-Shirt,2026-05-10
+CUST0612,Christopher Thomas,46,Female,88975,Electronics,171.18,1,3,4.4,12,18,Bluetooth Speaker,2026-06-17
+CUST0613,Michelle Harris,27,Female,43302,Electronics,131.78,1,4,4.8,30,18,Laptop,2026-05-30
+CUST0614,Andrew Lewis,37,Male,68931,Beauty,264.1,1,10,3.6,23,30,Lipstick Set,2026-06-06
+CUST0615,Ashley Mitchell,52,Male,105934,Beauty,349.21,1,14,4.8,4,85,Moisturizer,2026-06-25
+CUST0616,James Garcia,36,Female,68261,Sports & Outdoors,102.33,0,3,4.7,130,13,Dumbbells Set,2026-02-19
+CUST0617,Sandra Perez,26,Female,50294,Clothing,175.68,1,6,4.5,279,26,Sneakers,2025-09-23
+CUST0618,Deborah Flores,37,Female,63359,Home & Kitchen,178.01,0,5,3.2,98,15,Desk Lamp,2026-03-23
+CUST0619,Michael Carter,18,Male,124024,Home & Kitchen,363.71,0,7,3.8,44,79,Desk Lamp,2026-05-16
+CUST0620,Charles Scott,35,Female,81977,Electronics,160.14,1,3,4.4,86,22,Wireless Headphones,2026-04-04
+CUST0621,Amanda Mitchell,31,Female,146082,Sports & Outdoors,447.83,1,13,3.2,120,87,Dumbbells Set,2026-03-01
+CUST0622,Betty Wilson,26,Female,77913,Clothing,95.56,1,2,4.6,106,13,Dress,2026-03-15
+CUST0623,Timothy Clark,41,Male,62289,Sports & Outdoors,127.67,0,4,3.7,53,13,Yoga Mat,2026-05-07
+CUST0624,Mark Robinson,38,Male,77999,Electronics,134.75,0,3,3.7,38,13,Bluetooth Speaker,2026-05-22
+CUST0625,Kimberly Ramirez,35,Female,73721,Clothing,153.41,0,3,4.2,134,12,Dress,2026-02-15
+CUST0626,George Rodriguez,20,Male,43498,Sports & Outdoors,349.06,1,13,3.5,12,93,Backpack,2026-06-17
+CUST0627,Steven Harris,39,Female,66606,Clothing,146.37,1,5,3.8,133,18,Jacket,2026-02-16
+CUST0628,Nancy Jackson,28,Female,48080,Clothing,90.85,0,4,4.5,51,12,Sneakers,2026-05-09
+CUST0629,Melissa Allen,51,Female,56306,Sports & Outdoors,84.03,0,4,4.2,31,13,Water Bottle,2026-05-29
+CUST0630,Kimberly Green,27,Male,25220,Sports & Outdoors,329.28,1,11,3.9,28,86,Camping Tent,2026-06-01
+CUST0631,Daniel Baker,24,Male,33481,Clothing,120.17,1,5,4.3,82,27,Sweater,2026-04-08
+CUST0632,Kenneth Lee,20,Male,44819,Sports & Outdoors,118.66,1,5,4.9,126,18,Running Shoes,2026-02-23
+CUST0633,Kevin Rivera,18,Female,76776,Sports & Outdoors,268.44,0,7,4.2,309,42,Water Bottle,2025-08-24
+CUST0634,Margaret Smith,53,Male,95991,Clothing,248.86,1,12,5.0,18,75,T-Shirt,2026-06-11
+CUST0635,Richard Moore,45,Male,118105,Home & Kitchen,68.92,0,2,4.3,346,27,Air Fryer,2025-07-18
+CUST0636,Brian Jackson,33,Male,74605,Electronics,144.12,0,1,4.8,69,22,Smartwatch,2026-04-21
+CUST0637,Michael Flores,44,Male,85900,Sports & Outdoors,157.14,1,5,4.1,21,23,Running Shoes,2026-06-08
+CUST0638,Brian Jackson,31,Male,44151,Beauty,19.32,0,1,4.8,95,17,Face Serum,2026-03-26
+CUST0639,Carol Lee,19,Male,150685,Home & Kitchen,467.28,1,10,4.8,1,91,Air Fryer,2026-06-28
+CUST0640,Deborah Lewis,36,Male,68823,Home & Kitchen,175.93,1,12,4.8,55,32,Dinnerware Set,2026-05-05
+CUST0641,Joshua Gonzalez,63,Male,44900,Clothing,268.66,1,6,4.8,8,61,Dress,2026-06-21
+CUST0642,Barbara Mitchell,34,Male,35513,Beauty,456.91,1,14,3.9,5,86,Lipstick Set,2026-06-24
+CUST0643,William Hernandez,18,Female,142048,Beauty,316.64,1,10,3.9,18,86,Eye Palette,2026-06-11
+CUST0644,John Martinez,22,Female,76516,Sports & Outdoors,296.03,1,11,3.1,52,64,Camping Tent,2026-05-08
+CUST0645,Andrew Scott,49,Female,139287,Home & Kitchen,568.75,1,21,4.0,88,87,Dinnerware Set,2026-04-02
+CUST0646,Barbara King,51,Male,109481,Clothing,175.11,0,5,3.1,5,18,Sneakers,2026-06-24
+CUST0647,Betty Garcia,42,Female,42821,Clothing,164.35,1,7,4.4,7,65,Dress,2026-06-22
+CUST0648,Lisa Jackson,29,Male,51226,Sports & Outdoors,137.87,1,5,3.9,51,34,Backpack,2026-05-09
+CUST0649,Kimberly Carter,38,Male,118974,Home & Kitchen,446.46,1,11,3.4,50,77,Vacuum Cleaner,2026-05-10
+CUST0650,Michelle Flores,51,Male,77010,Home & Kitchen,122.31,0,2,4.8,324,8,Vacuum Cleaner,2025-08-09
+CUST0651,Linda Harris,42,Female,65279,Home & Kitchen,320.81,0,15,4.0,84,68,Coffee Maker,2026-04-06
+CUST0652,Deborah White,48,Female,61797,Home & Kitchen,151.12,1,6,3.5,265,35,Desk Lamp,2025-10-07
+CUST0653,Steven Garcia,49,Male,96403,Sports & Outdoors,326.67,1,16,3.8,22,84,Backpack,2026-06-07
+CUST0654,Robert Wilson,22,Male,49162,Beauty,55.08,1,4,3.7,96,14,Moisturizer,2026-03-25
+CUST0655,Brian Mitchell,35,Female,57421,Electronics,320.96,1,11,4.8,36,57,Tablet,2026-05-24
+CUST0656,Mary Robinson,46,Female,134460,Electronics,475.23,1,17,3.9,9,96,Smartphone,2026-06-20
+CUST0657,Thomas Scott,50,Male,73434,Clothing,315.71,1,9,4.8,32,58,Jacket,2026-05-28
+CUST0658,Mark Green,32,Female,73748,Electronics,263.02,1,14,4.3,65,62,Laptop,2026-04-25
+CUST0659,Paul Smith,32,Male,45618,Sports & Outdoors,81.51,0,3,3.6,235,6,Yoga Mat,2025-11-06
+CUST0660,Robert Thompson,38,Male,40122,Home & Kitchen,351.42,1,14,4.1,13,89,Dinnerware Set,2026-06-16
+CUST0661,Timothy Lewis,63,Female,32550,Electronics,323.93,1,12,4.1,41,84,Laptop,2026-05-19
+CUST0662,Joseph Rodriguez,46,Female,59489,Sports & Outdoors,202.6,0,5,4.0,1,31,Water Bottle,2026-06-28
+CUST0663,Elizabeth Martin,38,Female,49959,Electronics,157.2,0,6,3.9,47,30,Bluetooth Speaker,2026-05-13
+CUST0664,Elizabeth Davis,48,Male,146025,Sports & Outdoors,604.49,1,16,5.0,11,83,Running Shoes,2026-06-18
+CUST0665,Jennifer Martin,41,Male,48934,Home & Kitchen,87.76,1,3,4.0,26,18,Air Fryer,2026-06-03
+CUST0666,Michelle Allen,18,Male,121423,Clothing,369.79,1,18,3.9,18,85,Sweater,2026-06-11
+CUST0667,Richard Davis,37,Male,72166,Sports & Outdoors,204.5,0,7,4.4,10,54,Yoga Mat,2026-06-19
+CUST0668,Kimberly Robinson,41,Male,24315,Electronics,205.91,1,7,4.4,64,60,Smartwatch,2026-04-26
+CUST0669,George Nguyen,67,Female,64556,Home & Kitchen,144.36,1,8,5.0,6,33,Air Fryer,2026-06-23
+CUST0670,Jessica Miller,48,Female,61579,Clothing,327.36,1,13,4.0,20,58,Jacket,2026-06-09
+CUST0671,Nancy Flores,44,Female,60082,Clothing,246.07,1,6,4.1,3,50,Sweater,2026-06-26
+CUST0672,Christopher Ramirez,50,Male,100468,Clothing,245.22,1,8,4.4,148,73,Jeans,2026-02-01
+CUST0673,Michelle Ramirez,33,Female,70621,Clothing,118.39,0,1,3.2,117,14,Dress,2026-03-04
+CUST0674,Donald Robinson,49,Female,24931,Home & Kitchen,302.37,1,12,4.3,9,88,Vacuum Cleaner,2026-06-20
+CUST0675,Barbara Adams,42,Male,51230,Clothing,91.72,1,4,4.8,65,17,Sweater,2026-04-25
+CUST0676,George Green,59,Male,65527,Electronics,106.11,0,1,4.3,142,7,Bluetooth Speaker,2026-02-07
+CUST0677,Emily Nguyen,18,Female,20176,Clothing,37.72,0,5,4.1,204,9,T-Shirt,2025-12-07
+CUST0678,Paul Wright,55,Female,51620,Clothing,167.91,1,8,3.3,365,39,Jacket,2025-06-29
+CUST0679,Deborah Nguyen,33,Female,135520,Sports & Outdoors,261.12,1,10,3.7,52,79,Backpack,2026-05-08
+CUST0680,Lisa Allen,46,Male,51675,Sports & Outdoors,278.66,1,5,4.2,89,52,Camping Tent,2026-04-01
+CUST0681,Steven Rodriguez,40,Female,120732,Sports & Outdoors,363.84,1,11,4.6,11,71,Backpack,2026-06-18
+CUST0682,Elizabeth Mitchell,39,Female,61096,Electronics,189.36,0,2,4.1,115,23,Wireless Headphones,2026-03-06
+CUST0683,Joseph Jones,56,Female,39472,Electronics,271.3,1,10,3.7,42,72,Tablet,2026-05-18
+CUST0684,Lisa Harris,32,Female,60081,Electronics,125.12,0,3,4.7,33,14,Smartphone,2026-05-27
+CUST0685,Christopher Miller,34,Female,63947,Home & Kitchen,114.18,0,2,3.0,270,9,Dinnerware Set,2025-10-02
+CUST0686,Barbara Harris,46,Female,38201,Electronics,430.0,1,17,5.0,3,81,Bluetooth Speaker,2026-06-26
+CUST0687,Joseph King,64,Female,44875,Home & Kitchen,382.7,1,15,5.0,40,75,Vacuum Cleaner,2026-05-20
+CUST0688,Joshua Smith,24,Male,54938,Clothing,195.34,1,7,3.8,47,69,T-Shirt,2026-05-13
+CUST0689,Sarah Wilson,29,Male,152547,Home & Kitchen,393.69,1,11,2.9,103,81,Dinnerware Set,2026-03-18
+CUST0690,Linda Nelson,47,Male,81260,Home & Kitchen,352.14,1,8,3.2,1,67,Desk Lamp,2026-06-28
+CUST0691,Carol Walker,18,Female,29680,Clothing,342.68,1,17,4.7,27,82,Dress,2026-06-02
+CUST0692,Mary Thomas,34,Male,128976,Sports & Outdoors,609.63,1,14,4.5,3,89,Dumbbells Set,2026-06-26
+CUST0693,Steven Williams,19,Male,95575,Home & Kitchen,198.11,1,15,4.5,15,82,Air Fryer,2026-06-14
+CUST0694,Betty Hill,46,Male,97817,Home & Kitchen,170.0,1,6,4.1,39,24,Coffee Maker,2026-05-21
+CUST0695,Joshua Walker,18,Female,126045,Beauty,555.36,1,11,4.2,19,74,Hair Dryer,2026-06-10
+CUST0696,Emily Roberts,46,Male,69925,Sports & Outdoors,204.86,1,3,3.3,7,55,Water Bottle,2026-06-22
+CUST0697,Carol Perez,22,Female,84861,Electronics,274.9,1,11,2.9,129,51,Wireless Headphones,2026-02-20
+CUST0698,William Miller,27,Male,24358,Sports & Outdoors,240.26,1,10,4.1,149,71,Camping Tent,2026-01-31
+CUST0699,Elizabeth Hill,54,Male,128298,Sports & Outdoors,445.01,1,8,3.0,11,71,Backpack,2026-06-18
+CUST0700,Paul Allen,31,Male,125306,Clothing,419.37,1,17,3.1,20,83,Sweater,2026-06-09
+CUST0701,James Roberts,18,Female,79631,Home & Kitchen,355.01,1,9,4.7,54,62,Coffee Maker,2026-05-06
+CUST0702,Margaret Anderson,29,Female,54760,Beauty,125.02,1,4,5.0,86,19,Lipstick Set,2026-04-04
+CUST0703,Melissa Carter,30,Male,78646,Home & Kitchen,174.35,0,14,3.8,86,39,Vacuum Cleaner,2026-04-04
+CUST0704,Jennifer Jackson,35,Female,48852,Electronics,429.06,1,19,4.6,63,74,Tablet,2026-04-27
+CUST0705,James Torres,18,Male,81064,Beauty,184.29,1,11,4.8,51,54,Eye Palette,2026-05-09
+CUST0706,Christopher Clark,24,Female,124725,Beauty,540.99,1,10,4.7,46,74,Eye Palette,2026-05-14
+CUST0707,Thomas Wright,30,Female,88400,Sports & Outdoors,289.05,0,5,4.3,18,63,Water Bottle,2026-06-11
+CUST0708,Betty Carter,30,Male,81917,Sports & Outdoors,270.18,1,6,4.1,203,54,Running Shoes,2025-12-08
+CUST0709,Kimberly Scott,43,Female,22798,Home & Kitchen,327.0,1,12,4.2,22,85,Dinnerware Set,2026-06-07
+CUST0710,Amanda Sanchez,61,Male,64178,Electronics,195.98,1,3,4.2,36,28,Tablet,2026-05-24
+CUST0711,Brian Hernandez,48,Male,45396,Beauty,281.72,0,10,3.6,128,64,Lipstick Set,2026-02-21
+CUST0712,Donna Hall,36,Male,152321,Electronics,416.85,1,12,5.0,17,81,Smartphone,2026-06-12
+CUST0713,Donald Hill,61,Female,113431,Home & Kitchen,543.6,1,13,4.7,20,90,Air Fryer,2026-06-09
+CUST0714,Joshua Williams,21,Female,41053,Beauty,92.81,0,3,3.8,29,14,Hair Dryer,2026-05-31
+CUST0715,Charles Rivera,43,Male,68550,Clothing,107.56,0,3,2.3,39,8,Dress,2026-05-21
+CUST0716,James Gonzalez,29,Female,110242,Sports & Outdoors,583.14,1,10,4.3,17,78,Backpack,2026-06-12
+CUST0717,Joseph Flores,42,Male,50948,Home & Kitchen,209.11,0,8,4.0,66,37,Air Fryer,2026-04-24
+CUST0718,David Garcia,66,Female,79931,Home & Kitchen,182.17,1,7,3.8,37,33,Desk Lamp,2026-05-23
+CUST0719,Emily Gonzalez,28,Male,35685,Electronics,154.01,0,5,2.9,203,26,Smartphone,2025-12-08
+CUST0720,George Scott,23,Female,25470,Home & Kitchen,281.48,1,12,4.5,33,92,Air Fryer,2026-05-27
+CUST0721,Richard Robinson,33,Female,78659,Home & Kitchen,281.33,1,13,3.4,30,48,Air Fryer,2026-05-30
+CUST0722,Michael Scott,35,Male,53129,Home & Kitchen,248.78,1,14,4.3,119,62,Coffee Maker,2026-03-02
+CUST0723,Thomas Wright,36,Female,77812,Beauty,225.91,1,7,4.5,44,49,Hair Dryer,2026-05-16
+CUST0724,Jessica Carter,45,Female,81039,Beauty,239.15,1,2,3.6,53,34,Eye Palette,2026-05-07
+CUST0725,Emily Johnson,32,Female,138084,Electronics,226.7,1,8,4.4,11,78,Laptop,2026-06-18
+CUST0726,Joseph Baker,21,Male,46935,Beauty,130.42,0,3,3.5,91,20,Lipstick Set,2026-03-30
+CUST0727,James Hall,40,Female,35523,Electronics,554.92,1,17,4.9,52,92,Laptop,2026-05-08
+CUST0728,Nancy Jones,52,Male,82915,Home & Kitchen,166.23,0,4,4.7,99,41,Air Fryer,2026-03-22
+CUST0729,Sarah Lopez,30,Male,69036,Clothing,137.45,0,6,3.4,172,36,Jeans,2026-01-08
+CUST0730,Thomas Wilson,23,Male,40510,Clothing,244.54,1,16,5.0,20,60,Sweater,2026-06-09
+CUST0731,Deborah Miller,52,Male,79916,Beauty,189.48,1,2,2.7,92,31,Hair Dryer,2026-03-29
+CUST0732,Paul Williams,32,Female,32830,Home & Kitchen,366.15,1,16,3.2,71,93,Vacuum Cleaner,2026-04-19
+CUST0733,Andrew Moore,29,Female,96196,Sports & Outdoors,320.52,1,13,3.8,2,87,Water Bottle,2026-06-27
+CUST0734,Timothy Torres,49,Male,103231,Beauty,417.2,1,11,5.0,34,83,Face Serum,2026-05-26
+CUST0735,John Allen,40,Female,22242,Clothing,361.45,0,11,3.9,44,76,Sneakers,2026-05-16
+CUST0736,Brian King,22,Female,30378,Electronics,137.72,1,6,3.9,1,72,Smartphone,2026-06-28
+CUST0737,Matthew Nguyen,45,Male,23470,Sports & Outdoors,418.32,1,15,4.9,3,93,Water Bottle,2026-06-26
+CUST0738,Thomas Thomas,61,Female,73472,Sports & Outdoors,312.97,1,10,3.8,23,64,Water Bottle,2026-06-06
+CUST0739,Ashley Ramirez,48,Male,69847,Home & Kitchen,227.34,0,6,4.0,14,63,Blender,2026-06-15
+CUST0740,Sarah Lewis,42,Male,55780,Sports & Outdoors,175.05,1,7,3.4,55,39,Camping Tent,2026-05-05
+CUST0741,Michael Campbell,23,Female,36436,Sports & Outdoors,119.92,0,5,4.5,243,16,Running Shoes,2025-10-29
+CUST0742,Richard Martinez,43,Male,87549,Electronics,278.97,1,7,3.3,29,60,Wireless Headphones,2026-05-31
+CUST0743,William Green,43,Female,64763,Home & Kitchen,63.92,0,2,4.7,64,8,Blender,2026-04-26
+CUST0744,Andrew Brown,37,Female,125073,Clothing,369.37,1,12,3.5,9,79,T-Shirt,2026-06-20
+CUST0745,Thomas Walker,28,Male,59971,Home & Kitchen,347.81,1,7,4.6,28,42,Blender,2026-06-01
+CUST0746,Kimberly Scott,46,Female,43479,Beauty,239.15,1,7,5.0,39,75,Moisturizer,2026-05-21
+CUST0747,Carol Hill,18,Male,70332,Sports & Outdoors,238.4,0,8,3.8,159,35,Dumbbells Set,2026-01-21
+CUST0748,Charles Thompson,56,Female,59237,Beauty,366.3,1,6,4.2,35,61,Eye Palette,2026-05-25
+CUST0749,Jennifer Harris,46,Female,57521,Clothing,225.27,1,10,3.7,13,65,Jeans,2026-06-16
+CUST0750,Nancy Clark,28,Female,47010,Electronics,130.59,1,6,5.0,12,26,Smartphone,2026-06-17
+CUST0751,Joseph Lee,42,Female,68786,Home & Kitchen,329.97,1,4,5.0,1,62,Dinnerware Set,2026-06-28
+CUST0752,Sarah Lewis,43,Female,90260,Sports & Outdoors,165.8,1,1,4.5,291,12,Running Shoes,2025-09-11
+CUST0753,Barbara Johnson,28,Male,50504,Home & Kitchen,95.66,0,4,4.5,261,19,Desk Lamp,2025-10-11
+CUST0754,Jennifer Wilson,44,Male,42826,Electronics,422.9,1,12,3.7,14,94,Smartphone,2026-06-15
+CUST0755,Donald Scott,35,Male,127626,Beauty,663.25,1,13,3.2,26,98,Hair Dryer,2026-06-03
+CUST0756,Jennifer Miller,38,Female,80735,Electronics,214.32,0,3,3.2,25,38,Tablet,2026-06-04
+CUST0757,Matthew Martin,70,Male,47772,Home & Kitchen,394.14,1,15,4.0,5,82,Vacuum Cleaner,2026-06-24
+CUST0758,William King,45,Male,145277,Home & Kitchen,347.64,1,17,4.2,43,91,Blender,2026-05-17
+CUST0759,Sandra Wright,38,Female,73841,Clothing,163.56,1,12,3.3,365,51,Dress,2025-06-29
+CUST0760,Emily Hill,34,Female,79187,Sports & Outdoors,377.61,1,11,3.5,4,63,Running Shoes,2026-06-25
+CUST0761,Kenneth Wright,18,Female,50325,Beauty,83.34,1,3,4.8,61,9,Hair Dryer,2026-04-29
+CUST0762,Jennifer Lewis,31,Female,35505,Home & Kitchen,308.31,1,5,3.3,23,69,Air Fryer,2026-06-06
+CUST0763,James King,43,Male,32686,Beauty,353.79,1,5,4.0,90,79,Hair Dryer,2026-03-31
+CUST0764,Ashley Carter,31,Female,28877,Beauty,406.04,1,7,4.7,39,85,Lipstick Set,2026-05-21
+CUST0765,James Scott,37,Female,100415,Sports & Outdoors,381.99,1,17,4.5,6,86,Running Shoes,2026-06-23
+CUST0766,David Rivera,26,Female,84904,Clothing,186.58,1,4,3.9,82,33,Jacket,2026-04-08
+CUST0767,Kenneth Thomas,27,Female,33350,Sports & Outdoors,303.41,1,13,3.9,53,94,Water Bottle,2026-05-07
+CUST0768,Robert Lopez,22,Male,27605,Beauty,282.13,1,10,3.0,54,71,Hair Dryer,2026-05-06
+CUST0769,Brian Flores,21,Female,101634,Electronics,463.7,1,14,4.6,35,80,Wireless Headphones,2026-05-25
+CUST0770,Paul Johnson,30,Male,98704,Home & Kitchen,293.79,1,3,3.9,6,21,Blender,2026-06-23
+CUST0771,Mark Campbell,36,Male,25587,Clothing,188.38,1,13,4.9,105,76,T-Shirt,2026-03-16
+CUST0772,Nancy Clark,39,Female,87399,Beauty,129.32,1,3,4.9,206,14,Lipstick Set,2025-12-05
+CUST0773,John Perez,21,Male,37214,Clothing,69.92,1,3,3.8,107,16,T-Shirt,2026-03-14
+CUST0774,Betty Jones,47,Female,152025,Home & Kitchen,445.58,1,13,4.4,1,91,Vacuum Cleaner,2026-06-28
+CUST0775,Linda Roberts,33,Male,27806,Beauty,278.26,1,12,4.6,226,66,Perfume,2025-11-15
+CUST0776,John Gonzalez,22,Female,65338,Electronics,196.67,0,4,3.1,128,31,Bluetooth Speaker,2026-02-21
+CUST0777,Susan Walker,21,Female,50037,Home & Kitchen,323.48,1,8,4.0,51,61,Blender,2026-05-09
+CUST0778,George Williams,31,Male,39614,Home & Kitchen,332.05,1,16,5.0,13,83,Air Fryer,2026-06-16
+CUST0779,Patricia Nelson,34,Male,43153,Clothing,65.11,1,3,4.3,108,6,Dress,2026-03-13
+CUST0780,James Hernandez,30,Female,80291,Beauty,195.52,1,11,3.8,94,42,Perfume,2026-03-27
+CUST0781,John Nguyen,29,Female,70476,Clothing,201.22,0,4,3.7,8,46,Jacket,2026-06-21
+CUST0782,Jessica Hernandez,28,Female,142799,Sports & Outdoors,432.32,0,13,3.9,86,70,Water Bottle,2026-04-04
+CUST0783,Timothy Green,52,Male,132051,Clothing,365.1,1,4,5.0,3,89,Dress,2026-06-26
+CUST0784,Michael Rodriguez,48,Female,36602,Sports & Outdoors,300.12,1,12,4.1,15,61,Camping Tent,2026-06-14
+CUST0785,Mark Campbell,41,Male,148374,Beauty,391.24,1,8,5.0,14,86,Lipstick Set,2026-06-15
+CUST0786,Thomas Williams,18,Female,37945,Sports & Outdoors,109.07,0,2,3.4,143,20,Water Bottle,2026-02-06
+CUST0787,Ashley Gonzalez,61,Male,79103,Home & Kitchen,117.18,1,9,3.7,136,58,Desk Lamp,2026-02-13
+CUST0788,Joshua Scott,49,Male,104102,Clothing,250.46,1,9,4.2,7,76,Sneakers,2026-06-22
+CUST0789,Thomas Wright,45,Female,56687,Sports & Outdoors,189.27,0,7,4.1,8,35,Running Shoes,2026-06-21
+CUST0790,Mary Flores,51,Female,87885,Clothing,295.43,0,8,4.3,129,33,Jacket,2026-02-20
+CUST0791,Kevin Wright,49,Female,109220,Beauty,393.8,1,11,3.2,119,85,Hair Dryer,2026-03-02
+CUST0792,Charles Lee,43,Female,89366,Electronics,156.23,1,3,4.6,75,35,Smartphone,2026-04-15
+CUST0793,Robert Williams,50,Male,95880,Electronics,524.44,1,20,4.8,1,89,Wireless Headphones,2026-06-28
+CUST0794,Richard Miller,18,Male,62405,Beauty,168.71,1,12,2.9,8,50,Eye Palette,2026-06-21
+CUST0795,Donna Hall,27,Female,133336,Clothing,369.55,1,9,4.1,30,74,Sweater,2026-05-30
+CUST0796,James Wilson,32,Female,59023,Electronics,200.07,0,7,3.5,111,30,Laptop,2026-03-10
+CUST0797,Patricia White,18,Female,79459,Electronics,91.17,1,3,4.5,24,11,Bluetooth Speaker,2026-06-05
+CUST0798,John Campbell,32,Male,38770,Electronics,98.22,0,3,4.1,19,11,Wireless Headphones,2026-06-10
+CUST0799,Michael Miller,29,Male,66681,Clothing,167.1,1,12,4.2,112,47,Jeans,2026-03-09
+CUST0800,Jessica Torres,28,Male,75351,Sports & Outdoors,390.77,1,9,3.8,51,65,Running Shoes,2026-05-09
+CUST0801,Deborah Green,47,Female,70129,Beauty,248.52,1,10,4.2,256,51,Moisturizer,2025-10-16
+CUST0802,Barbara Scott,39,Female,75856,Clothing,410.96,0,7,4.1,20,54,Sweater,2026-06-09
+CUST0803,Mark Thompson,58,Female,56158,Home & Kitchen,226.5,1,10,4.5,88,62,Blender,2026-04-02
+CUST0804,Kenneth Ramirez,32,Female,83546,Sports & Outdoors,202.73,1,7,4.2,34,38,Backpack,2026-05-26
+CUST0805,Deborah Scott,50,Female,45589,Beauty,460.19,0,12,3.5,16,94,Face Serum,2026-06-13
+CUST0806,James Campbell,18,Male,35962,Sports & Outdoors,92.42,0,5,3.9,57,16,Yoga Mat,2026-05-03
+CUST0807,Karen Smith,52,Female,64798,Clothing,172.6,1,4,4.2,5,20,Jacket,2026-06-24
+CUST0808,Brian Moore,18,Male,107605,Beauty,343.29,1,15,4.6,8,90,Lipstick Set,2026-06-21
+CUST0809,Thomas White,41,Male,24996,Home & Kitchen,175.1,1,2,4.5,1,78,Coffee Maker,2026-06-28
+CUST0810,Andrew Wilson,27,Male,70534,Beauty,104.47,0,5,2.8,53,28,Perfume,2026-05-07
+CUST0811,Brian Hall,36,Male,74811,Home & Kitchen,322.01,1,9,4.7,91,54,Coffee Maker,2026-03-30
+CUST0812,Andrew Harris,39,Male,62630,Home & Kitchen,102.55,0,4,3.9,150,17,Blender,2026-01-30
+CUST0813,Margaret Clark,35,Male,78109,Clothing,173.71,1,7,4.5,169,33,Dress,2026-01-11
+CUST0814,Joshua Smith,36,Female,93260,Sports & Outdoors,386.3,1,20,4.8,29,90,Yoga Mat,2026-05-31
+CUST0815,Andrew Martinez,32,Female,64170,Clothing,270.21,1,11,4.8,20,66,Jeans,2026-06-09
+CUST0816,George Sanchez,33,Female,67241,Sports & Outdoors,112.93,1,6,5.0,19,28,Backpack,2026-06-10
+CUST0817,Margaret Jackson,45,Female,153787,Home & Kitchen,501.7,1,17,3.4,54,81,Coffee Maker,2026-05-06
+CUST0818,Melissa Brown,33,Female,31686,Beauty,287.31,1,10,4.0,41,77,Hair Dryer,2026-05-19
+CUST0819,Brian Rodriguez,49,Male,71008,Clothing,362.64,1,11,4.8,226,42,Sneakers,2025-11-15
+CUST0820,Andrew Gonzalez,40,Male,31470,Home & Kitchen,472.97,1,13,2.7,17,92,Vacuum Cleaner,2026-06-12
+CUST0821,Andrew Garcia,63,Male,55567,Beauty,214.44,1,4,3.5,1,35,Lipstick Set,2026-06-28
+CUST0822,Christopher Thompson,43,Male,82369,Clothing,138.51,0,6,3.6,7,23,Jacket,2026-06-22
+CUST0823,Mark Flores,30,Male,79016,Clothing,216.73,0,8,4.2,73,37,Jeans,2026-04-17
+CUST0824,Elizabeth Carter,45,Male,136353,Electronics,219.88,0,21,4.4,15,73,Wireless Headphones,2026-06-14
+CUST0825,Elizabeth Jackson,47,Male,26932,Electronics,321.45,1,10,4.5,26,77,Smartwatch,2026-06-03
+CUST0826,Mary Perez,43,Male,60928,Clothing,125.8,1,4,4.5,26,15,Jeans,2026-06-03
+CUST0827,Timothy Taylor,32,Female,81086,Clothing,81.02,1,7,5.0,81,43,Dress,2026-04-09
+CUST0828,Mary Harris,43,Male,25479,Electronics,429.86,1,5,3.5,41,86,Smartwatch,2026-05-19
+CUST0829,Brian Flores,46,Female,134154,Electronics,409.82,1,14,2.8,39,87,Smartphone,2026-05-21
+CUST0830,Sarah Nelson,21,Female,39915,Electronics,93.69,0,6,4.5,27,11,Smartwatch,2026-06-02
+CUST0831,Michelle Harris,51,Male,64646,Sports & Outdoors,110.3,1,3,4.2,151,15,Camping Tent,2026-01-29
+CUST0832,Christopher Young,34,Male,148606,Sports & Outdoors,371.63,1,10,3.8,44,71,Running Shoes,2026-05-16
+CUST0833,Amanda Johnson,53,Male,23539,Sports & Outdoors,388.52,1,18,5.0,6,89,Water Bottle,2026-06-23
+CUST0834,Betty Mitchell,35,Male,93865,Home & Kitchen,475.65,1,14,3.7,59,97,Blender,2026-05-01
+CUST0835,Jessica Allen,38,Female,87682,Home & Kitchen,116.19,0,6,3.6,210,11,Vacuum Cleaner,2025-12-01
+CUST0836,Mary Scott,51,Female,28747,Home & Kitchen,269.62,1,9,4.8,88,64,Vacuum Cleaner,2026-04-02
+CUST0837,Jennifer Campbell,43,Female,78349,Sports & Outdoors,236.89,1,6,4.8,113,39,Camping Tent,2026-03-08
+CUST0838,Anthony Thomas,18,Male,52633,Home & Kitchen,147.99,1,8,4.5,58,56,Dinnerware Set,2026-05-02
+CUST0839,Paul Rodriguez,61,Male,52219,Sports & Outdoors,183.73,1,4,4.7,28,44,Backpack,2026-06-01
+CUST0840,Richard Rodriguez,69,Female,81594,Sports & Outdoors,181.21,1,6,5.0,139,57,Dumbbells Set,2026-02-10
+CUST0841,Deborah Martinez,37,Male,38276,Sports & Outdoors,328.3,1,9,5.0,70,69,Backpack,2026-04-20
+CUST0842,Linda Lopez,44,Female,72014,Clothing,165.11,1,5,4.2,241,17,Dress,2025-10-31
+CUST0843,Christopher Clark,38,Female,39850,Home & Kitchen,203.91,1,13,3.3,132,70,Air Fryer,2026-02-17
+CUST0844,Michael Rodriguez,44,Male,105638,Sports & Outdoors,502.22,1,9,3.6,31,72,Backpack,2026-05-29
+CUST0845,Andrew Flores,47,Male,56635,Clothing,287.09,1,10,4.6,94,40,Dress,2026-03-27
+CUST0846,Jennifer Hall,49,Female,114982,Sports & Outdoors,499.16,1,13,4.9,27,78,Running Shoes,2026-06-02
+CUST0847,Lisa Lopez,33,Female,87068,Clothing,324.65,1,10,3.1,68,59,Jeans,2026-04-22
+CUST0848,John Clark,44,Male,82026,Beauty,140.45,0,3,4.2,86,16,Perfume,2026-04-04
+CUST0849,Richard Carter,36,Male,148178,Beauty,549.67,1,12,3.7,128,70,Hair Dryer,2026-02-21
+CUST0850,Christopher Robinson,42,Male,77825,Electronics,243.81,1,12,4.9,25,67,Bluetooth Speaker,2026-06-04
+CUST0851,Matthew Campbell,23,Female,20692,Sports & Outdoors,312.45,1,13,4.4,110,64,Backpack,2026-03-11
+CUST0852,Michelle Rivera,39,Male,71293,Beauty,212.18,0,5,4.5,129,44,Face Serum,2026-02-20
+CUST0853,John Thomas,55,Female,47764,Electronics,166.93,1,5,4.0,37,26,Bluetooth Speaker,2026-05-23
+CUST0854,Timothy Green,18,Male,139013,Beauty,536.41,1,17,3.9,35,93,Face Serum,2026-05-25
+CUST0855,Deborah Jackson,39,Female,127263,Home & Kitchen,525.47,1,8,4.9,23,78,Dinnerware Set,2026-06-06
+CUST0856,Brian King,50,Male,87128,Beauty,247.06,1,7,5.0,39,53,Moisturizer,2026-05-21
+CUST0857,Linda Lopez,42,Male,28644,Home & Kitchen,322.59,1,7,5.0,112,71,Vacuum Cleaner,2026-03-09
+CUST0858,Sandra Nguyen,46,Male,68347,Electronics,78.03,1,3,5.0,108,5,Smartwatch,2026-03-13
+CUST0859,Michelle Rivera,24,Male,21765,Electronics,134.07,1,7,4.0,69,29,Smartphone,2026-04-21
+CUST0860,Mark Green,27,Female,149033,Beauty,480.77,1,20,4.3,27,90,Eye Palette,2026-06-02
+CUST0861,Steven Flores,38,Male,20923,Beauty,458.82,1,14,4.6,35,85,Moisturizer,2026-05-25
+CUST0862,Nancy Torres,25,Male,104472,Clothing,373.0,1,17,3.7,21,88,Jeans,2026-06-08
+CUST0863,Patricia Clark,56,Female,42660,Beauty,365.3,1,10,4.1,14,91,Lipstick Set,2026-06-15
+CUST0864,Linda Rodriguez,43,Male,136279,Home & Kitchen,336.73,1,10,4.5,27,71,Coffee Maker,2026-06-02
+CUST0865,Ashley Wright,29,Male,66057,Beauty,267.99,1,11,4.6,123,61,Perfume,2026-02-26
+CUST0866,Kevin Walker,18,Female,59238,Electronics,266.96,1,7,3.4,35,65,Bluetooth Speaker,2026-05-25
+CUST0867,Jessica Scott,22,Female,84088,Sports & Outdoors,310.75,1,8,4.3,62,54,Dumbbells Set,2026-04-28
+CUST0868,Elizabeth Brown,58,Female,152643,Electronics,384.81,1,7,3.8,3,89,Tablet,2026-06-26
+CUST0869,Joshua Martin,32,Female,49515,Electronics,123.74,1,4,4.3,226,13,Smartphone,2025-11-15
+CUST0870,Barbara Hernandez,29,Female,78284,Sports & Outdoors,308.56,0,4,3.0,70,55,Backpack,2026-04-20
+CUST0871,Barbara Robinson,33,Female,41198,Electronics,57.07,1,1,4.2,5,10,Smartwatch,2026-06-24
+CUST0872,Matthew Jones,33,Female,65151,Electronics,19.99,1,7,4.6,96,8,Smartwatch,2026-03-25
+CUST0873,Linda Hall,36,Female,33277,Beauty,244.47,1,14,4.2,10,64,Hair Dryer,2026-06-19
+CUST0874,Susan Flores,18,Male,102476,Sports & Outdoors,255.09,1,10,3.2,53,94,Yoga Mat,2026-05-07
+CUST0875,Brian Hill,43,Female,87852,Home & Kitchen,242.48,1,2,4.0,72,40,Blender,2026-04-18
+CUST0876,Donna Thompson,33,Male,54421,Beauty,327.47,1,13,5.0,75,67,Hair Dryer,2026-04-15
+CUST0877,Ashley Young,21,Male,34464,Clothing,135.09,1,9,4.1,24,26,Dress,2026-06-05
+CUST0878,Richard Smith,34,Male,142884,Electronics,321.84,1,13,4.7,56,87,Tablet,2026-05-04
+CUST0879,Donna Clark,37,Female,90767,Home & Kitchen,451.83,1,14,5.0,66,74,Dinnerware Set,2026-04-24
+CUST0880,Susan Smith,24,Male,71819,Home & Kitchen,265.78,1,7,4.0,43,40,Coffee Maker,2026-05-17
+CUST0881,Steven Scott,18,Female,28978,Electronics,188.4,1,7,3.7,98,32,Tablet,2026-03-23
+CUST0882,Betty Campbell,37,Male,64906,Clothing,104.2,0,7,4.1,86,10,Jacket,2026-04-04
+CUST0883,Carol Walker,34,Female,41733,Clothing,100.58,1,3,4.1,51,19,Sneakers,2026-05-09
+CUST0884,Sandra Wright,18,Female,86203,Beauty,299.31,1,11,4.0,61,65,Eye Palette,2026-04-29
+CUST0885,Dorothy Martin,25,Female,84303,Electronics,307.4,1,9,3.8,42,37,Wireless Headphones,2026-05-18
+CUST0886,Nancy Thompson,25,Male,25244,Home & Kitchen,141.01,1,5,4.1,47,27,Coffee Maker,2026-05-13
+CUST0887,Matthew Green,46,Male,77049,Beauty,310.44,1,5,4.2,142,46,Perfume,2026-02-07
+CUST0888,Timothy Martin,55,Female,59507,Home & Kitchen,105.33,1,3,3.9,23,23,Vacuum Cleaner,2026-06-06
+CUST0889,Jessica White,39,Female,60564,Home & Kitchen,226.71,1,4,4.4,177,27,Air Fryer,2026-01-03
+CUST0890,Barbara Davis,38,Female,83664,Clothing,194.17,1,5,4.4,284,22,T-Shirt,2025-09-18
+CUST0891,Mary Walker,45,Male,102620,Beauty,477.18,1,14,4.7,59,90,Eye Palette,2026-05-01
+CUST0892,Karen Roberts,36,Female,149401,Electronics,498.82,1,11,3.9,11,82,Bluetooth Speaker,2026-06-18
+CUST0893,William Wilson,37,Male,54009,Sports & Outdoors,238.82,1,9,3.1,132,61,Yoga Mat,2026-02-17
+CUST0894,John Baker,48,Male,39913,Electronics,276.23,1,16,5.0,16,74,Smartphone,2026-06-13
+CUST0895,Kevin Mitchell,41,Female,126048,Home & Kitchen,441.76,0,10,3.4,140,73,Desk Lamp,2026-02-09
+CUST0896,Christopher Gonzalez,32,Male,43660,Sports & Outdoors,355.28,1,8,4.0,168,72,Water Bottle,2026-01-12
+CUST0897,Kevin Davis,35,Female,154246,Home & Kitchen,236.66,1,5,4.3,5,74,Coffee Maker,2026-06-24
+CUST0898,Donna Scott,18,Male,32551,Home & Kitchen,377.1,1,19,4.4,13,92,Dinnerware Set,2026-06-16
+CUST0899,Elizabeth Rivera,56,Female,69267,Clothing,340.94,1,4,3.8,119,49,T-Shirt,2026-03-02
+CUST0900,Nancy Wright,50,Female,95177,Electronics,379.79,1,10,4.6,87,75,Laptop,2026-04-03
+CUST0901,Patricia Miller,45,Female,114873,Beauty,468.8,1,8,4.6,80,86,Face Serum,2026-04-10
+CUST0902,Joshua Nguyen,49,Female,71364,Home & Kitchen,191.53,0,7,3.7,25,42,Blender,2026-06-04
+CUST0903,Amanda Carter,55,Male,75725,Beauty,148.38,1,5,3.4,9,32,Hair Dryer,2026-06-20
+CUST0904,Brian Robinson,26,Male,75441,Beauty,396.38,1,6,4.3,27,68,Face Serum,2026-06-02
+CUST0905,Joseph Martinez,32,Female,41276,Beauty,48.25,0,1,4.6,225,7,Perfume,2025-11-16
+CUST0906,Kevin Perez,71,Female,72777,Electronics,281.59,1,5,3.6,42,49,Smartphone,2026-05-18
+CUST0907,Daniel Walker,48,Female,98970,Home & Kitchen,137.18,1,5,4.7,1,24,Blender,2026-06-28
+CUST0908,William Allen,39,Male,84319,Electronics,259.41,1,12,3.3,1,60,Smartwatch,2026-06-28
+CUST0909,Robert Martin,34,Female,58848,Beauty,244.75,1,11,3.9,57,69,Perfume,2026-05-03
+CUST0910,Kimberly Hernandez,44,Female,41445,Home & Kitchen,409.29,1,17,4.3,19,85,Air Fryer,2026-06-10
+CUST0911,Emily Ramirez,51,Female,50226,Home & Kitchen,282.58,1,15,3.3,33,69,Dinnerware Set,2026-05-27
+CUST0912,Barbara Nelson,34,Male,49041,Sports & Outdoors,55.62,1,4,3.2,3,10,Running Shoes,2026-06-26
+CUST0913,Joshua Robinson,32,Female,70621,Beauty,306.01,1,10,3.6,39,54,Perfume,2026-05-21
+CUST0914,Betty Jones,45,Male,86781,Sports & Outdoors,285.44,1,3,3.6,60,53,Running Shoes,2026-04-30
+CUST0915,Michelle Nelson,41,Male,158742,Clothing,469.27,0,15,3.9,40,71,Sweater,2026-05-20
+CUST0916,Kenneth Smith,39,Male,64271,Beauty,302.04,1,6,4.2,57,62,Hair Dryer,2026-05-03
+CUST0917,Donna Torres,18,Female,133709,Home & Kitchen,678.4,1,18,3.5,6,93,Blender,2026-06-23
+CUST0918,Carol Martin,30,Female,62965,Home & Kitchen,118.92,0,2,3.0,14,12,Coffee Maker,2026-06-15
+CUST0919,Donna Allen,18,Female,39846,Home & Kitchen,69.92,1,3,4.3,129,13,Coffee Maker,2026-02-20
+CUST0920,Kimberly Brown,47,Male,88634,Home & Kitchen,146.68,0,11,4.1,10,19,Coffee Maker,2026-06-19
+CUST0921,Mary Thomas,37,Female,62483,Beauty,120.77,1,1,5.0,53,12,Eye Palette,2026-05-07
+CUST0922,Matthew Sanchez,44,Female,66642,Clothing,155.06,1,7,4.1,104,38,Dress,2026-03-17
+CUST0923,William Gonzalez,39,Female,67751,Home & Kitchen,188.61,1,10,4.6,27,29,Vacuum Cleaner,2026-06-02
+CUST0924,Kevin Rodriguez,33,Male,112453,Electronics,290.58,1,17,4.3,97,81,Wireless Headphones,2026-03-24
+CUST0925,Ashley Nelson,18,Female,36233,Clothing,67.89,1,1,4.0,98,9,T-Shirt,2026-03-23
+CUST0926,Anthony Robinson,28,Female,80988,Beauty,288.55,1,17,4.5,55,68,Hair Dryer,2026-05-05
+CUST0927,Mark Harris,36,Female,43210,Beauty,306.43,1,16,4.5,162,78,Hair Dryer,2026-01-18
+CUST0928,Ashley Campbell,36,Male,70883,Home & Kitchen,161.21,0,4,4.4,45,31,Vacuum Cleaner,2026-05-15
+CUST0929,Andrew White,51,Male,77593,Sports & Outdoors,162.94,0,10,4.0,163,34,Running Shoes,2026-01-17
+CUST0930,Linda Nguyen,21,Female,48625,Electronics,161.48,0,6,3.9,31,23,Wireless Headphones,2026-05-29
+CUST0931,Dorothy Carter,52,Female,80279,Electronics,394.95,0,14,4.1,9,61,Bluetooth Speaker,2026-06-20
+CUST0932,Jennifer Thomas,36,Female,85013,Electronics,204.65,1,5,4.1,26,41,Tablet,2026-06-03
+CUST0933,Emily Martin,50,Male,104737,Sports & Outdoors,105.98,1,4,4.3,18,23,Yoga Mat,2026-06-11
+CUST0934,Steven Walker,42,Female,76375,Home & Kitchen,208.01,1,8,4.7,365,49,Blender,2025-06-29
+CUST0935,Brian Hill,37,Female,56363,Sports & Outdoors,184.36,1,9,4.5,86,29,Water Bottle,2026-04-04
+CUST0936,Donald Nguyen,26,Male,54542,Home & Kitchen,244.81,0,8,3.7,2,38,Desk Lamp,2026-06-27
+CUST0937,Charles Young,32,Male,124120,Electronics,472.46,1,9,5.0,3,74,Smartwatch,2026-06-26
+CUST0938,Donna Moore,25,Female,45419,Electronics,121.39,1,5,5.0,46,16,Tablet,2026-05-14
+CUST0939,Barbara Nguyen,48,Male,51569,Home & Kitchen,384.82,1,10,4.8,16,69,Air Fryer,2026-06-13
+CUST0940,Brian Thomas,39,Female,118939,Sports & Outdoors,463.61,1,12,4.7,27,72,Yoga Mat,2026-06-02
+CUST0941,Jennifer Martinez,20,Male,50486,Beauty,95.78,1,7,4.6,125,33,Face Serum,2026-02-24
+CUST0942,Mark Campbell,40,Male,30554,Home & Kitchen,280.97,1,12,5.0,35,68,Coffee Maker,2026-05-25
+CUST0943,Timothy Davis,30,Male,112984,Beauty,501.56,1,11,4.1,4,72,Face Serum,2026-06-25
+CUST0944,Melissa Carter,18,Male,38448,Beauty,347.53,1,8,3.9,50,94,Face Serum,2026-05-10
+CUST0945,Dorothy Ramirez,36,Male,49102,Beauty,398.5,1,13,4.5,33,83,Face Serum,2026-05-27
+CUST0946,Dorothy Baker,45,Male,127345,Sports & Outdoors,446.96,1,17,4.3,40,93,Camping Tent,2026-05-20
+CUST0947,Margaret Flores,33,Female,30897,Home & Kitchen,235.6,1,11,4.8,35,81,Coffee Maker,2026-05-25
+CUST0948,Emily Sanchez,25,Female,74341,Clothing,82.11,0,4,3.7,56,19,Dress,2026-05-04
+CUST0949,Deborah Gonzalez,39,Female,68792,Clothing,218.05,1,9,4.7,245,43,Jacket,2025-10-27
+CUST0950,Carol Smith,44,Male,133013,Electronics,295.05,1,15,3.5,16,89,Bluetooth Speaker,2026-06-13
+CUST0951,Mark Thompson,37,Male,75224,Home & Kitchen,206.79,1,6,3.5,364,34,Air Fryer,2025-06-30
+CUST0952,Donna Garcia,28,Male,50506,Clothing,116.74,0,2,4.1,45,10,Sweater,2026-05-15
+CUST0953,Amanda Davis,32,Male,91930,Clothing,213.67,0,4,3.8,36,29,Sneakers,2026-05-24
+CUST0954,Michelle Torres,20,Male,45819,Clothing,127.99,1,5,4.3,15,29,Jacket,2026-06-14
+CUST0955,Kevin Jones,32,Female,76700,Home & Kitchen,72.0,0,3,3.3,134,13,Vacuum Cleaner,2026-02-15
+CUST0956,Kevin Roberts,49,Female,29388,Electronics,10.0,1,11,4.3,56,80,Smartwatch,2026-05-04
+CUST0957,Matthew Harris,44,Female,78098,Home & Kitchen,132.11,1,5,4.2,82,12,Blender,2026-04-08
+CUST0958,Robert Young,47,Male,71122,Clothing,226.34,1,6,4.3,270,49,Dress,2025-10-02
+CUST0959,Elizabeth Wright,24,Female,33979,Electronics,311.82,1,13,4.9,38,83,Laptop,2026-05-22
+CUST0960,Michael Williams,39,Male,107646,Home & Kitchen,215.51,1,10,4.0,41,97,Vacuum Cleaner,2026-05-19
+CUST0961,Ashley Martinez,47,Male,81137,Beauty,123.06,1,4,4.1,185,11,Lipstick Set,2025-12-26
+CUST0962,Nancy Sanchez,28,Male,59053,Beauty,137.3,1,7,3.7,55,51,Face Serum,2026-05-05
+CUST0963,George Roberts,56,Male,77208,Electronics,306.39,0,6,3.4,18,45,Laptop,2026-06-11
+CUST0964,Deborah Walker,38,Male,58461,Home & Kitchen,259.96,1,6,4.4,104,48,Blender,2026-03-17
+CUST0965,Betty Brown,42,Male,20496,Home & Kitchen,175.89,1,18,5.0,107,66,Coffee Maker,2026-03-14
+CUST0966,Timothy Roberts,38,Female,81713,Clothing,277.17,1,6,4.1,62,50,Sweater,2026-04-28
+CUST0967,Matthew Nelson,23,Male,25756,Beauty,301.79,1,8,3.9,41,82,Moisturizer,2026-05-19
+CUST0968,Daniel Young,26,Male,64970,Beauty,86.42,1,2,3.6,12,7,Eye Palette,2026-06-17
+CUST0969,John Gonzalez,57,Male,82199,Sports & Outdoors,164.42,1,5,4.8,97,24,Dumbbells Set,2026-03-24
+CUST0970,Robert Wright,40,Female,81144,Beauty,269.54,1,8,4.3,9,43,Moisturizer,2026-06-20
+CUST0971,Patricia Perez,18,Male,51396,Clothing,187.48,1,14,4.0,2,53,Dress,2026-06-27
+CUST0972,Sandra Baker,31,Male,86522,Clothing,91.76,1,9,4.4,3,21,T-Shirt,2026-06-26
+CUST0973,Elizabeth Young,27,Male,86374,Sports & Outdoors,313.88,1,11,3.5,4,57,Yoga Mat,2026-06-25
+CUST0974,Michelle Rodriguez,59,Male,105073,Electronics,382.18,1,16,4.9,34,90,Smartwatch,2026-05-26
+CUST0975,Michael Robinson,25,Male,24100,Electronics,64.55,1,3,3.5,67,9,Smartphone,2026-04-23
+CUST0976,Joshua Flores,26,Male,141518,Clothing,525.05,1,8,4.2,55,70,Sneakers,2026-05-05
+CUST0977,Melissa Baker,29,Female,30397,Sports & Outdoors,275.63,1,8,4.8,3,89,Backpack,2026-06-26
+CUST0978,Susan Carter,30,Male,63477,Home & Kitchen,346.28,1,13,3.6,42,61,Coffee Maker,2026-05-18
+CUST0979,Elizabeth Carter,45,Female,133055,Home & Kitchen,388.47,1,9,3.4,58,74,Dinnerware Set,2026-05-02
+CUST0980,Jessica Nguyen,44,Male,121988,Sports & Outdoors,368.17,1,14,3.9,5,79,Running Shoes,2026-06-24
+CUST0981,Mary Young,48,Male,94090,Clothing,422.32,1,19,4.4,59,86,T-Shirt,2026-05-01
+CUST0982,Emily Jackson,18,Female,58711,Beauty,159.05,1,9,4.4,166,46,Eye Palette,2026-01-14
+CUST0983,Elizabeth Green,33,Female,80000,Beauty,207.27,0,4,4.1,36,41,Perfume,2026-05-24
+CUST0984,Donna Hall,34,Male,63015,Beauty,140.46,0,10,5.0,50,40,Hair Dryer,2026-05-10
+CUST0985,Kenneth Martin,23,Female,86977,Sports & Outdoors,451.11,1,9,4.0,11,61,Dumbbells Set,2026-06-18
+CUST0986,Dorothy Miller,44,Female,77388,Sports & Outdoors,269.98,1,4,4.0,154,29,Backpack,2026-01-26
+CUST0987,Deborah Green,31,Male,29709,Clothing,178.29,1,12,4.5,2,76,T-Shirt,2026-06-27
+CUST0988,Carol Walker,43,Female,100279,Electronics,430.03,1,19,3.5,50,85,Smartphone,2026-05-10
+CUST0989,Charles Wilson,37,Female,23322,Sports & Outdoors,245.6,1,10,3.4,51,72,Running Shoes,2026-05-09
+CUST0990,Melissa Brown,35,Male,103464,Electronics,394.06,1,11,4.8,25,77,Laptop,2026-06-04
+CUST0991,Robert Thomas,40,Female,85362,Home & Kitchen,132.06,1,8,4.2,33,37,Vacuum Cleaner,2026-05-27
+CUST0992,Carol Lee,38,Male,78622,Home & Kitchen,190.59,1,5,4.2,47,17,Air Fryer,2026-05-13
+CUST0993,Melissa Clark,61,Male,39989,Clothing,368.16,1,15,3.6,27,79,T-Shirt,2026-06-02
+CUST0994,Ashley Brown,22,Female,156755,Sports & Outdoors,506.71,1,12,5.0,19,92,Running Shoes,2026-06-10
+CUST0995,Lisa Rodriguez,55,Female,98211,Home & Kitchen,214.28,1,8,4.2,64,29,Blender,2026-04-26
+CUST0996,William Williams,34,Male,32791,Electronics,185.08,1,13,3.5,27,92,Laptop,2026-06-02
+CUST0997,David Carter,35,Female,44524,Home & Kitchen,416.46,1,14,3.3,2,78,Dinnerware Set,2026-06-27
+CUST0998,Kenneth Flores,31,Male,61305,Sports & Outdoors,205.24,1,12,3.4,365,58,Dumbbells Set,2025-06-29
+CUST0999,Dorothy Young,32,Male,52430,Beauty,285.21,1,9,3.8,14,43,Lipstick Set,2026-06-15
+CUST1000,Margaret Mitchell,28,Male,35344,Beauty,241.24,1,6,4.5,4,63,Hair Dryer,2026-06-25
